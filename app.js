@@ -223,8 +223,9 @@
       (state.letter ? " · буква " + esc(state.letter) : " · все буквы") +
       (state.glossary ? " · " + esc(glossaryShort(state.glossary)) : " · все разделы");
     clearFilterEl.hidden = !state.tag;
-    termsEl.innerHTML = "";
-    for (i = 0; i < shown.length; i += 1) { termsEl.innerHTML += termMarkup(shown[i]); }
+    var listHtml = "";
+    for (i = 0; i < shown.length; i += 1) { listHtml += termMarkup(shown[i]); }
+    termsEl.innerHTML = listHtml;
     emptyEl.hidden = shown.length !== 0;
   }
   function scrollToElement(id, offset) {
