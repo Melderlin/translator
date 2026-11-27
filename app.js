@@ -1,405 +1,76 @@
-/* Translator Dream Tool. ES5 only; all navigation after loading is in memory. */
+/* Translator Dream Tool v2 — ES5, no frameworks, no runtime search. */
 (function () {
-  var data = null;
-  var state = { glossary: "", tag: "", letter: "A", term: "" };
-  var app = document.getElementById("app");
-  var status = document.getElementById("status");
-  var workspace = document.getElementById("workspace");
-  var sectionNav = document.getElementById("section-nav");
-  var bottomNav = document.getElementById("bottom-nav");
-  var titleEl = document.getElementById("view-title");
-  var summaryEl = document.getElementById("view-summary");
-  var letterNav = document.getElementById("letter-nav");
-  var termsEl = document.getElementById("term-list");
-  var emptyEl = document.getElementById("empty");
-  var clearFilterEl = document.getElementById("clear-filter");
-  var selectedTermId = "";
-  var SHORT = {
-    pelvis: "Таз", vulva: "Вульва", vagina: "Влагалище", uterus: "Матка",
-    cervix: "Шейка", tubes: "Трубы", ovaries: "Яичники", cycle: "Цикл"
-  };
-  var EN_SHORT = {
-    pelvis: "PELVIS", vulva: "VULVA", vagina: "VAGINA", uterus: "UTERUS",
-    cervix: "CERVIX", tubes: "TUBES", ovaries: "OVARIES", cycle: "CYCLE"
-  };
-  var COLORS = {
-    pelvis: "#7057b8", vulva: "#c44770", vagina: "#16817d", uterus: "#2867b2",
-    cervix: "#b9691c", tubes: "#39804f", ovaries: "#9451a8", cycle: "#987008"
-  };
+  var catalog = null, terms = [], selectedDiscipline = "propedeutics", selectedTopic = "", selectedLetter = "", selectedTerm = "";
+  var status = document.getElementById("status"), disciplineNav = document.getElementById("discipline-nav");
+  var topicScreen = document.getElementById("topic-screen"), glossaryScreen = document.getElementById("glossary-screen");
+  var topicGrid = document.getElementById("topic-grid"), termList = document.getElementById("term-list");
+  var letterNav = document.getElementById("letter-nav"), empty = document.getElementById("empty");
   var LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-
-  function decode(value) {
-    try { return decodeURIComponent(String(value).replace(/\+/g, " ")); }
-    catch (ignore) { return String(value); }
+  function esc(v) { return String(v == null ? "" : v).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;"); }
+  function allTopics() { var out=[], i,j; for(i=0;i<catalog.disciplines.length;i++){for(j=0;j<catalog.disciplines[i].topics.length;j++){out.push(catalog.disciplines[i].topics[j]);}} return out; }
+  function discipline(id) { var i; for(i=0;i<catalog.disciplines.length;i++){if(catalog.disciplines[i].id===id)return catalog.disciplines[i];} return catalog.disciplines[0]; }
+  function topic(id) { var a=allTopics(),i; for(i=0;i<a.length;i++){if(a[i].id===id)return a[i];} return null; }
+  function term(id) { var i; for(i=0;i<terms.length;i++){if(terms[i].id===id)return terms[i];} return null; }
+  function letterOf(t) { var c=String(t.term_en||"").charAt(0).toUpperCase(); return LETTERS.indexOf(c)>=0?c:"#"; }
+  function scopedTerms() { var out=[],i; for(i=0;i<terms.length;i++){if(terms[i].glossary===selectedTopic)out.push(terms[i]);} out.sort(function(a,b){return a.term_en.toLowerCase()<b.term_en.toLowerCase()?-1:1;}); return out; }
+  function availableLetters(list) { var seen={},out=[],i,c; for(i=0;i<list.length;i++)seen[letterOf(list[i])]=1; for(i=0;i<LETTERS.length;i++){c=LETTERS.charAt(i);if(seen[c])out.push(c);} if(seen["#"])out.push("#"); return out; }
+  function renderDisciplines() {
+    var html="",i,d; for(i=0;i<catalog.disciplines.length;i++){d=catalog.disciplines[i]; html+='<button class="discipline-card '+(selectedDiscipline===d.id?'active':'')+'" data-action="discipline" data-id="'+esc(d.id)+'" style="--tile:'+esc(d.color)+'"><span class="discipline-icon">'+esc(d.icon)+'</span><span class="discipline-name">'+esc(d.name)+'</span><small>'+esc(d.subtitle)+'</small></button>';}
+    disciplineNav.innerHTML=html;
   }
-  function encode(value) { return encodeURIComponent(value); }
-  function termLetter(term) {
-    var letter = String(term.term_en || "").charAt(0).toUpperCase();
-    return LETTERS.indexOf(letter) !== -1 ? letter : "#";
-  }
-  function parseHash() {
-    var result = { glossary: "", tag: "", letter: "", term: "" };
-    var hash = window.location.hash ? window.location.hash.substring(1) : "";
-    if (!hash) { result.letter = "A"; }
-    var parts = hash.split("&"), i, pair, key, value;
-    for (i = 0; i < parts.length; i += 1) {
-      pair = parts[i].split("=");
-      if (pair.length < 2) { continue; }
-      key = decode(pair.shift()); value = decode(pair.join("="));
-      if (key === "glossary" || key === "tag" || key === "letter" || key === "term") { result[key] = value; }
+  function renderTopics() {
+    var d=discipline(selectedDiscipline), html="",i,t,count;
+    document.getElementById("discipline-title").innerHTML=esc(d.name);
+    document.getElementById("discipline-description").innerHTML="Выбери нужный тематический глоссарий";
+    for(i=0;i<d.topics.length;i++){t=d.topics[i];count=0;var j;for(j=0;j<terms.length;j++){if(terms[j].glossary===t.id)count++;}
+      html+='<button class="topic-card" data-action="topic" data-id="'+esc(t.id)+'" style="--tile:'+esc(t.color||d.color)+'"><span class="topic-icon">'+esc(t.icon||"✚")+'</span><span class="topic-copy"><strong>'+esc(t.name)+'</strong><small>'+count+' терминов · '+esc(t.short||"ГЛОССАРИЙ")+'</small></span><span class="topic-arrow">›</span></button>';
     }
-    if (result.term) {
-      var selected = findTerm(result.term);
-      if (selected) { result.glossary = selected.glossary; result.tag = ""; result.letter = termLetter(selected); }
-    }
-    if (result.letter !== "" && result.letter !== "#" && LETTERS.indexOf(result.letter) === -1) { result.letter = "A"; }
-    return result;
+    topicGrid.innerHTML=html; topicScreen.hidden=false; glossaryScreen.hidden=true;
   }
-  function buildHash() {
-    var parts = [];
-    if (state.term) { return "term=" + encode(state.term); }
-    if (state.glossary) { parts.push("glossary=" + encode(state.glossary)); }
-    if (state.tag) { parts.push("tag=" + encode(state.tag)); }
-    if (state.letter !== "") { parts.push("letter=" + encode(state.letter)); }
-    return parts.join("&");
+  function renderLetters(list) {
+    var chars=availableLetters(list),html='<button class="letter-button '+(!selectedLetter?'active':'')+'" data-action="letter" data-letter="">ВСЕ</button>',i,c,n;
+    for(i=0;i<chars.length;i++){c=chars[i];n=0;for(var j=0;j<list.length;j++)if(letterOf(list[j])===c)n++;html+='<button class="letter-button '+(selectedLetter===c?'active':'')+'" data-action="letter" data-letter="'+c+'">'+c+'<small>'+n+'</small></button>';}
+    letterNav.innerHTML=html;
   }
-  function updateUrl() {
-    var hash = buildHash();
-    var url = window.location.pathname + window.location.search + (hash ? "#" + hash : "");
-    var current = window.location.pathname + window.location.search + window.location.hash;
-    if (url === current) { return; }
-    if (window.history && window.history.pushState) {
-      window.history.pushState(null, document.title, url);
-    } else {
-      window.location.hash = hash;
-    }
+  function relatedMarkup(t) { var html="",i,r; for(i=0;i<(t.related||[]).length;i++){r=term(t.related[i]);if(r)html+='<button class="related-chip" data-action="open-term" data-id="'+esc(r.id)+'"><b>'+esc(r.term_en)+'</b><small>'+esc(r.term_ru)+'</small></button>';} return html; }
+  function termMarkup(t) {
+    var open=selectedTerm===t.id,html='<article class="term-card '+(open?'expanded':'')+'"><button class="term-trigger" data-action="open-term" data-id="'+esc(t.id)+'" aria-expanded="'+(open?'true':'false')+'"><span class="term-word"><b>'+esc(t.term_en)+'</b><strong>'+esc(t.term_ru)+'</strong>'+(t.pronunciation_ru?'<small>🔊 '+esc(t.pronunciation_ru)+'</small>':'')+'</span><span class="term-plus">'+(open?'−':'+')+'</span></button>';
+    if(open){html+='<div class="term-expanded"><p>'+esc(t.definition_ru)+'</p>'+(t.tags&&t.tags.length?'<div class="tag-row">'+t.tags.slice(0,6).map(function(x){return '<span>'+esc(x)+'</span>';}).join("")+'</div>':'')+(relatedMarkup(t)?'<div class="related-title">СВЯЗАННЫЕ ТЕРМИНЫ</div><div class="related-row">'+relatedMarkup(t)+'</div>':'')+'</div>';}
+    return html+'</article>';
   }
-  function navigate(shouldScroll) {
-    updateUrl();
-    render();
-    if (shouldScroll) { scrollToElement("view-heading", 150); }
+  function renderGlossary() {
+    var t=topic(selectedTopic),d=discipline(selectedDiscipline),list=scopedTerms(),shown=[],i;
+    if(!t){renderTopics();return;}
+    document.getElementById("topic-title").innerHTML=esc(t.name);
+    document.getElementById("topic-summary").innerHTML=list.length+" терминов · нажми на карточку, чтобы увидеть перевод и пояснение";
+    document.getElementById("current-discipline").innerHTML=esc(d.name);
+    renderLetters(list);
+    for(i=0;i<list.length;i++)if(!selectedLetter||letterOf(list[i])===selectedLetter)shown.push(list[i]);
+    var html="";for(i=0;i<shown.length;i++)html+=termMarkup(shown[i]);termList.innerHTML=html;empty.hidden=shown.length>0;
+    topicScreen.hidden=true;glossaryScreen.hidden=false;
   }
-  function esc(value) {
-    return String(value === null || typeof value === "undefined" ? "" : value)
-      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  function navigateTopic(id) { selectedTopic=id;selectedLetter="";selectedTerm="";renderGlossary();window.location.hash="topic="+encodeURIComponent(id);window.scrollTo(0,0); }
+  function onClick(e) {
+    var n=e.target;while(n&&n!==document&&!n.getAttribute("data-action"))n=n.parentNode;if(!n||n===document)return;
+    var action=n.getAttribute("data-action"),id=n.getAttribute("data-id");
+    if(action==="discipline"){selectedDiscipline=id;selectedTopic="";selectedTerm="";renderDisciplines();renderTopics();window.location.hash="discipline="+encodeURIComponent(id);window.scrollTo(0,0);}
+    if(action==="topic")navigateTopic(id);
+    if(action==="letter"){selectedLetter=n.getAttribute("data-letter")||"";selectedTerm="";renderGlossary();}
+    if(action==="open-term"){selectedTerm=selectedTerm===id?"":id;renderGlossary();}
   }
-  function findTerm(id) {
-    var i;
-    if (!data) { return null; }
-    for (i = 0; i < data.terms.length; i += 1) {
-      if (data.terms[i].id === id) { return data.terms[i]; }
-    }
-    return null;
-  }
-  function glossaryLabel(id) {
-    var i;
-    for (i = 0; i < data.glossaries.length; i += 1) {
-      if (data.glossaries[i].id === id) { return data.glossaries[i].name_ru || data.glossaries[i].name_en || id; }
-    }
-    return id;
-  }
-  function glossaryShort(id) { return SHORT[id] || glossaryLabel(id); }
-  function sectionClass(id) { return "section-" + id; }
-  function getScopedTerms() {
-    var result = [], i, term;
-    for (i = 0; i < data.terms.length; i += 1) {
-      term = data.terms[i];
-      if (state.glossary && term.glossary !== state.glossary) { continue; }
-      if (state.tag && term.tags.indexOf(state.tag) === -1) { continue; }
-      result.push(term);
-    }
-    result.sort(function (a, b) {
-      var x = String(a.term_en).toLowerCase(), y = String(b.term_en).toLowerCase();
-      if (x < y) { return -1; }
-      if (x > y) { return 1; }
-      return a.id < b.id ? -1 : (a.id > b.id ? 1 : 0);
-    });
-    return result;
-  }
-  function availableLetters(terms) {
-    var found = {}, result = [], i, letter;
-    for (i = 0; i < terms.length; i += 1) { found[termLetter(terms[i])] = true; }
-    for (i = 0; i < LETTERS.length; i += 1) {
-      letter = LETTERS.charAt(i);
-      if (found[letter]) { result.push(letter); }
-    }
-    if (found["#"]) { result.push("#"); }
-    return result;
-  }
-  function countForLetter(terms, letter) {
-    var count = 0, i;
-    for (i = 0; i < terms.length; i += 1) { if (termLetter(terms[i]) === letter) { count += 1; } }
-    return count;
-  }
-  function validCurrentLetter(terms) {
-    var available = availableLetters(terms);
-    if (state.letter === "" || available.indexOf(state.letter) !== -1) { return; }
-    if (available.indexOf("A") !== -1) { state.letter = "A"; }
-    else { state.letter = available.length ? available[0] : ""; }
-  }
-  function buttonMarkup(id, isActive, isAll) {
-    var label = isAll ? "Все разделы" : glossaryShort(id);
-    var english = isAll ? "ALL TERMS" : (EN_SHORT[id] || id.toUpperCase());
-    return '<button type="button" class="section-button' + (isAll ? ' nav-all' : ' ' + sectionClass(id)) + (isActive ? ' is-active' : '') +
-      '" data-action="' + (isAll ? 'all' : 'glossary') + '"' + (isAll ? '' : ' data-glossary="' + esc(id) + '"') +
-      ' aria-pressed="' + (isActive ? 'true' : 'false') + '">' + esc(label) + '<small>' + esc(english) + '</small></button>';
-  }
-  function renderSectionNav() {
-    var html = "", i, item;
-    for (i = 0; i < data.glossaries.length; i += 1) {
-      item = data.glossaries[i];
-      html += buttonMarkup(item.id, state.glossary === item.id && !state.tag, false);
-    }
-    sectionNav.innerHTML = html;
-    bottomNav.innerHTML = html;
-    var allButton = document.querySelector(".all-button");
-    allButton.className = "all-button" + (!state.glossary && !state.tag ? " is-active" : "");
-  }
-  function renderLetters(scoped) {
-    var letters = availableLetters(scoped), html = "", i, letter, count;
-    html += '<button type="button" class="letter-button' + (state.letter === "" ? " is-active" : "") + '" data-action="letter" data-letter="" aria-pressed="' + (state.letter === "" ? "true" : "false") + '">Все</button>';
-    for (i = 0; i < letters.length; i += 1) {
-      letter = letters[i]; count = countForLetter(scoped, letter);
-      html += '<button type="button" class="letter-button' + (state.letter === letter ? " is-active" : "") + '" data-action="letter" data-letter="' + esc(letter) + '" aria-pressed="' + (state.letter === letter ? "true" : "false") + '">' +
-        esc(letter) + '<span class="letter-count">' + count + '</span></button>';
-    }
-    letterNav.innerHTML = html;
-  }
-  function tagMarkup(tags) {
-    var html = "", max = Math.min(tags.length, 6), i;
-    for (i = 0; i < max; i += 1) {
-      html += '<button type="button" class="tag-chip" data-action="tag" data-tag="' + esc(tags[i]) + '">' + esc(tags[i]) + '</button>';
-    }
-    if (tags.length > max) { html += '<span class="tag-chip">+' + (tags.length - max) + '</span>'; }
-    return html;
-  }
-  function relatedMarkup(term) {
-    var html = "", i, related;
-    for (i = 0; i < term.related.length; i += 1) {
-      related = findTerm(term.related[i]);
-      if (!related) { continue; }
-      html += '<button type="button" class="related-link ' + sectionClass(related.glossary) + '" data-action="term" data-id="' + esc(related.id) + '">' +
-        '<strong>' + esc(related.term_en) + '</strong><small>' + esc(related.term_ru) + ' · ' + esc(glossaryShort(related.glossary)) + '</small></button>';
-    }
-    return html || '<span class="bottom-hint">Связи не указаны.</span>';
-  }
-  function termMarkup(term) {
-    var expanded = state.term === term.id;
-    var id = "term-" + term.id.replace(/[^A-Za-z0-9_-]/g, "-");
-    var html = '<article id="' + esc(id) + '" class="term-row ' + sectionClass(term.glossary) + (expanded ? ' is-expanded' : '') + '">' +
-      '<button type="button" class="term-main" data-action="term" data-id="' + esc(term.id) + '" aria-expanded="' + (expanded ? "true" : "false") + '">' +
-      '<span class="row-cue">' + (expanded ? "−" : "+") + '</span><span class="term-line"><span class="term-en">' + esc(term.term_en) + '</span><span class="term-ru">' + esc(term.term_ru) + '</span></span>' +
-      (term.pronunciation_ru ? '<span class="term-pronunciation">Произн.: ' + esc(term.pronunciation_ru) + '</span>' : '') + '</button>';
-    if (expanded) {
-      html += '<div class="term-detail"><p class="term-definition">' + esc(term.definition_ru) + '</p>' +
-        '<div class="detail-label">Теги · нажмите, чтобы увидеть общий набор терминов</div><div class="detail-tags">' + tagMarkup(term.tags) + '</div>' +
-        '<div class="detail-label">Связанные термины · цвет показывает раздел</div><div class="related-list">' + relatedMarkup(term) + '</div>' +
-        '<div class="detail-footer"><button type="button" class="detail-action" data-action="close-term">Свернуть карточку</button>' +
-        '<button type="button" class="detail-action" data-action="top">↑ Переключить раздел</button></div></div>';
-    }
-    return html + '</article>';
-  }
-  function render() {
-    if (!data) { return; }
-    var scoped = getScopedTerms(), letters, shown = [], i, term, sectionTitle;
-    validCurrentLetter(scoped);
-    renderSectionNav();
-    renderLetters(scoped);
-    letters = availableLetters(scoped);
-    for (i = 0; i < scoped.length; i += 1) {
-      term = scoped[i];
-      if (state.letter === "" || termLetter(term) === state.letter) { shown.push(term); }
-    }
-    if (state.term) {
-      term = findTerm(state.term);
-      if (term) { state.glossary = term.glossary; state.tag = ""; }
-    }
-    if (state.tag) { sectionTitle = 'Тег: ' + state.tag; }
-    else if (state.glossary) { sectionTitle = glossaryLabel(state.glossary); }
-    else { sectionTitle = "Все термины"; }
-    titleEl.innerHTML = esc(sectionTitle);
-    summaryEl.innerHTML = shown.length + (shown.length === 1 ? " термин" : " терминов") +
-      (state.letter ? " · буква " + esc(state.letter) : " · все буквы") +
-      (state.glossary ? " · " + esc(glossaryShort(state.glossary)) : " · все разделы");
-    clearFilterEl.hidden = !state.tag;
-    var listHtml = "";
-    for (i = 0; i < shown.length; i += 1) { listHtml += termMarkup(shown[i]); }
-    termsEl.innerHTML = listHtml;
-    emptyEl.hidden = shown.length !== 0;
-  }
-  function scrollToElement(id, offset) {
-    window.setTimeout(function () {
-      var el = document.getElementById(id), top;
-      if (!el) { return; }
-      top = el.getBoundingClientRect().top + (window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop || 0) - offset;
-      if (top < 0) { top = 0; }
-      window.scrollTo(0, top);
-    }, 30);
-  }
-  function firstLetterForTerm(term) { return termLetter(term); }
-  function firstAvailableLetter() {
-    var letters = availableLetters(getScopedTerms());
-    return letters.indexOf("A") !== -1 ? "A" : (letters.length ? letters[0] : "");
-  }
-  function onClick(event) {
-    var node = event.target || event.srcElement, action, id, term, targetLetter;
-    if (node && node.nodeType === 3) { node = node.parentNode; }
-    while (node && node !== app && !(node.getAttribute && node.getAttribute("data-action"))) { node = node.parentNode; }
-    if (!node || node === app) { return; }
-    action = node.getAttribute("data-action");
-    if (event.preventDefault) { event.preventDefault(); }
-    if (action === "all") {
-      state.glossary = ""; state.tag = ""; state.term = "";
-      if (state.letter === "") { state.letter = firstAvailableLetter(); }
-      validCurrentLetter(getScopedTerms());
-      navigate(true);
-    } else if (action === "glossary") {
-      state.glossary = node.getAttribute("data-glossary") || "";
-      state.tag = ""; state.term = "";
-      if (state.letter === "") { state.letter = firstAvailableLetter(); }
-      validCurrentLetter(getScopedTerms());
-      navigate(true);
-    } else if (action === "letter") {
-      state.letter = node.getAttribute("data-letter") || "";
-      state.term = "";
-      navigate(true);
-    } else if (action === "term") {
-      id = node.getAttribute("data-id") || "";
-      term = findTerm(id);
-      if (term) {
-        if (state.term === id) { state.term = ""; }
-        else {
-          state.term = id; state.glossary = term.glossary; state.tag = "";
-          state.letter = firstLetterForTerm(term);
-        }
-        navigate(false);
-        if (state.term) { scrollToElement("term-" + id.replace(/[^A-Za-z0-9_-]/g, "-"), 145); }
-      }
-    } else if (action === "tag") {
-      state.tag = node.getAttribute("data-tag") || "";
-      state.glossary = ""; state.term = ""; state.letter = "";
-      navigate(true);
-    } else if (action === "clear-filter") {
-      state.tag = ""; state.glossary = ""; state.term = "";
-      state.letter = firstAvailableLetter();
-      navigate(true);
-    } else if (action === "close-term") {
-      state.term = "";
-      navigate(false);
-    } else if (action === "top") {
-      scrollToElement("view-heading", 145);
-      if (window.pageYOffset > 300) { window.scrollTo(0, 0); }
-    }
-  }
-  function validate(parsed) {
-    var ids = {}, knownGlossaries = {}, i, j, item;
-    if (!parsed || !parsed.glossaries || !parsed.terms || !(parsed.terms instanceof Array)) { throw new Error("Некорректный манифест или массив терминов."); }
-    for (i = 0; i < parsed.glossaries.length; i += 1) { knownGlossaries[parsed.glossaries[i].id] = true; }
-    for (i = 0; i < parsed.terms.length; i += 1) {
-      item = parsed.terms[i];
-      if (!item.id || !item.glossary || !item.term_en || !item.term_ru || !item.definition_ru || !(item.tags instanceof Array) || !(item.related instanceof Array)) {
-        throw new Error("У термина не заполнены обязательные поля.");
-      }
-      if (ids[item.id]) { throw new Error("Повторяется ID: " + item.id); }
-      if (!knownGlossaries[item.glossary]) { throw new Error("Неизвестный раздел: " + item.glossary); }
-      ids[item.id] = true;
-    }
-    for (i = 0; i < parsed.terms.length; i += 1) {
-      for (j = 0; j < parsed.terms[i].related.length; j += 1) {
-        if (!ids[parsed.terms[i].related[j]]) { throw new Error("Не найдена связанная запись: " + parsed.terms[i].related[j]); }
-      }
-    }
-    return parsed;
-  }
+  document.addEventListener("click",onClick,false);
+  document.getElementById("back-topics").addEventListener("click",function(){selectedTopic="";selectedTerm="";renderTopics();window.location.hash="discipline="+encodeURIComponent(selectedDiscipline);window.scrollTo(0,0);});
   function load() {
-    var xhr = new XMLHttpRequest();
-    xhr.open("GET", "data/glossaries.json", true);
-    xhr.onreadystatechange = function () {
-      if (xhr.readyState !== 4) { return; }
-      if ((xhr.status >= 200 && xhr.status < 300) || xhr.status === 0) {
-        try {
-          var manifest = JSON.parse(xhr.responseText);
-          if (manifest.terms) {
-            data = manifest;
-            finishLoading();
-          } else if (manifest.glossaries && manifest.term_files) {
-            data = { glossaries: manifest.glossaries, terms: [], term_files: manifest.term_files };
-            loadTermFiles(manifest.term_files);
-          } else { throw new Error("В манифесте не найдены terms или term_files."); }
-        } catch (error) {
-          status.innerHTML = "Не удалось загрузить данные: " + esc(error.message);
-        }
-      } else { status.innerHTML = "Не удалось загрузить data/glossaries.json (HTTP " + xhr.status + ")."; }
-    };
-    xhr.onerror = function () { status.innerHTML = "Ошибка сети при загрузке манифеста."; };
-    xhr.send(null);
-
-    function finishLoading() {
-      try {
-        data = validate(data);
-        state = parseHash();
-        if (state.term) {
-          var currentTerm = findTerm(state.term);
-          if (!currentTerm) { state.term = ""; }
-          else { state.glossary = currentTerm.glossary; state.letter = termLetter(currentTerm); state.tag = ""; }
-        }
-        validCurrentLetter(getScopedTerms());
-        workspace.hidden = false;
-        status.hidden = true;
-        render();
-        if (state.term) { scrollToElement("term-" + state.term.replace(/[^A-Za-z0-9_-]/g, "-"), 145); }
-      } catch (error) { status.innerHTML = "Ошибка данных глоссария: " + esc(error.message); }
-    }
-    function loadTermFiles(paths) {
-      var parts = [], pending = paths.length, failed = false, i;
-      if (!pending) { finishLoading(); return; }
-      function fail(message) {
-        if (failed) { return; }
-        failed = true;
-        status.innerHTML = message;
-      }
-      for (i = 0; i < paths.length; i += 1) {
-        (function (index) {
-          var termXhr = new XMLHttpRequest();
-          termXhr.open("GET", "data/" + paths[index], true);
-          termXhr.onreadystatechange = function () {
-            if (termXhr.readyState !== 4 || typeof parts[index] !== "undefined" || failed) { return; }
-            if ((termXhr.status >= 200 && termXhr.status < 300) || termXhr.status === 0) {
-              try {
-                var parsedTerms = JSON.parse(termXhr.responseText);
-                if (!(parsedTerms instanceof Array)) { throw new Error(paths[index] + " должен содержать массив."); }
-                parts[index] = parsedTerms;
-                pending -= 1;
-                if (pending === 0) {
-                  data.terms = [];
-                  var j, k;
-                  for (j = 0; j < parts.length; j += 1) {
-                    for (k = 0; k < parts[j].length; k += 1) { data.terms.push(parts[j][k]); }
-                  }
-                  delete data.term_files;
-                  finishLoading();
-                }
-              } catch (error) { fail("Ошибка в " + esc(paths[index]) + ": " + esc(error.message)); }
-            } else { fail("Не удалось загрузить data/" + esc(paths[index]) + " (HTTP " + termXhr.status + ")."); }
-          };
-          termXhr.onerror = function () { fail("Сетевая ошибка при загрузке data/" + esc(paths[index]) + "."); };
-          termXhr.send(null);
-        }(i));
-      }
+    var jobs=[],legacy=catalog.legacy_files||[],topics=allTopics(),i;
+    for(i=0;i<legacy.length;i++)jobs.push({file:legacy[i].file,legacy:legacy[i].legacy});
+    for(i=0;i<topics.length;i++)if(topics[i].file)jobs.push({file:topics[i].file,topic:topics[i].id});
+    jobs.push({file:"starter-terms.json",starter:true});
+    var pending=jobs.length,parts=new Array(jobs.length),failed=false;
+    for(i=0;i<jobs.length;i++)(function(index){var x=new XMLHttpRequest();x.open("GET","data/"+jobs[index].file,true);x.onreadystatechange=function(){if(x.readyState!==4||failed)return;if(x.status>=200&&x.status<300){try{parts[index]=JSON.parse(x.responseText);pending--;if(!pending)finish(jobs);}catch(err){failed=true;status.innerHTML="Ошибка данных "+esc(jobs[index].file)+": "+esc(err.message);}}else{failed=true;status.innerHTML="Не удалось загрузить "+esc(jobs[index].file)+" (HTTP "+x.status+").";}};x.onerror=function(){failed=true;status.innerHTML="Ошибка сети при загрузке "+esc(jobs[index].file);};x.send(null);}(i));
+    function finish(meta){var j,k,item,legacyMap={};for(j=0;j<topics.length;j++)if(topics[j].legacy)for(k=0;k<topics[j].legacy.length;k++)legacyMap[topics[j].legacy[k]]=topics[j].id;
+      terms=[];for(j=0;j<parts.length;j++){for(k=0;k<parts[j].length;k++){item=parts[j][k];if(meta[j].legacy)item.glossary=legacyMap[meta[j].legacy];terms.push(item);}}
+      status.hidden=true;renderDisciplines();renderTopics();
     }
   }
-  app.addEventListener("click", onClick, false);
-  document.querySelector(".sticky-shell").addEventListener("click", onClick, false);
-  window.addEventListener("popstate", function () {
-    if (!data) { return; }
-    state = parseHash();
-    render();
-  }, false);
-  window.addEventListener("hashchange", function () {
-    if (!data) { return; }
-    state = parseHash();
-    render();
-  }, false);
-  load();
+  var request=new XMLHttpRequest();request.open("GET","data/glossaries.json",true);request.onreadystatechange=function(){if(request.readyState!==4)return;if(request.status>=200&&request.status<300){try{catalog=JSON.parse(request.responseText);load();}catch(e){status.innerHTML="Ошибка каталога: "+esc(e.message);}}else status.innerHTML="Не удалось загрузить каталог (HTTP "+request.status+").";};request.onerror=function(){status.innerHTML="Нет соединения с каталогом.";};request.send(null);
 }());
