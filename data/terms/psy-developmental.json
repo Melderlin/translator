@@ -1,0 +1,2420 @@
+[
+  {
+    "id": "psy-developmental:intellectual-disability-id-1",
+    "glossary": "psy-developmental",
+    "term_en": "intellectual disability (ID)",
+    "term_ru": "интеллектуальная недостаточность / нарушение интеллектуального развития",
+    "pronunciation_ru": "/ˌɪntəˈlektʃuəl ˌdɪsəˈbɪləti/; интэле́кчуэл дисэби́лити",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:mental-retardation-1",
+    "glossary": "psy-developmental",
+    "term_en": "mental retardation",
+    "term_ru": "умственная отсталость (устар.)",
+    "pronunciation_ru": "/ˈmentl ˌretɑːrˈdeɪʃn/; ме́нтл ритардэ́йшн",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:cognitive-impairment-1",
+    "glossary": "psy-developmental",
+    "term_en": "cognitive impairment",
+    "term_ru": "когнитивное нарушение",
+    "pronunciation_ru": "/ˈkɒɡnətɪv ɪmˈpeəmənt/; ко́гнитив импэ́рмэнт",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:social-impairment-1",
+    "glossary": "psy-developmental",
+    "term_en": "social impairment",
+    "term_ru": "социальное нарушение",
+    "pronunciation_ru": "/ˈsəʊʃl ɪmˈpeəmənt/; со́ушл импэ́рмэнт",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:intellectual-functioning-1",
+    "glossary": "psy-developmental",
+    "term_en": "intellectual functioning",
+    "term_ru": "интеллектуальное функционирование",
+    "pronunciation_ru": "/ˌɪntəˈlektʃuəl ˈfʌŋkʃənɪŋ/; интэле́кчуэл фа́нкшэнинг",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:adaptive-behavior-1",
+    "glossary": "psy-developmental",
+    "term_en": "adaptive behavior",
+    "term_ru": "адаптивное поведение",
+    "pronunciation_ru": "/əˈdæptɪv bɪˈheɪvjə/; ада́птив бихэ́йвья",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:conceptual-skills-1",
+    "glossary": "psy-developmental",
+    "term_en": "conceptual skills",
+    "term_ru": "концептуальные навыки",
+    "pronunciation_ru": "/kənˈseptʃuəl skɪlz/; кэнсэ́пчуэл скилз",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:social-skills-1",
+    "glossary": "psy-developmental",
+    "term_en": "social skills",
+    "term_ru": "социальные навыки",
+    "pronunciation_ru": "/ˈsəʊʃl skɪlz/; со́ушл скилз",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:practical-skills-1",
+    "glossary": "psy-developmental",
+    "term_en": "practical skills",
+    "term_ru": "практические навыки",
+    "pronunciation_ru": "/ˈpræktɪkl skɪlz/; прэ́ктикл скилз",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:intelligence-quotient-iq-1",
+    "glossary": "psy-developmental",
+    "term_en": "intelligence quotient (IQ)",
+    "term_ru": "коэффициент интеллекта",
+    "pronunciation_ru": "/ɪnˈtelɪdʒəns ˈkwəʊʃnt/; интэ́лиджэнс куо́шэнт",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:adaptive-function-1",
+    "glossary": "psy-developmental",
+    "term_en": "adaptive function",
+    "term_ru": "адаптивная функция",
+    "pronunciation_ru": "/əˈdæptɪv ˈfʌŋkʃn/; ада́птив фа́нкшн",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:societal-norms-1",
+    "glossary": "psy-developmental",
+    "term_en": "societal norms",
+    "term_ru": "социальные нормы",
+    "pronunciation_ru": "/səˈsaɪətl nɔːmz/; соса́йэтл нормз",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:prevalence-1",
+    "glossary": "psy-developmental",
+    "term_en": "prevalence",
+    "term_ru": "распространённость",
+    "pronunciation_ru": "/ˈprevələns/; прэ́вэлэнс",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:dsm-5-1",
+    "glossary": "psy-developmental",
+    "term_en": "DSM-5",
+    "term_ru": "DSM-5",
+    "pronunciation_ru": "/ˌdiː es ˈem faɪv/; ди-эс-эм файв",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:severity-1",
+    "glossary": "psy-developmental",
+    "term_en": "severity",
+    "term_ru": "степень тяжести",
+    "pronunciation_ru": "/sɪˈverəti/; сивэ́рэти",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:icd-10-1",
+    "glossary": "psy-developmental",
+    "term_en": "ICD-10",
+    "term_ru": "МКБ-10",
+    "pronunciation_ru": "/ˌaɪ siː ˈdiː ten/; ай-си-ди тэн",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:deinstitutionalization-1",
+    "glossary": "psy-developmental",
+    "term_en": "deinstitutionalization",
+    "term_ru": "деинституционализация",
+    "pronunciation_ru": "/ˌdiːˌɪnstɪˌtjuːʃənəlaɪˈzeɪʃn/; ди-инститьюшэнэлайзэ́йшн",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:normalization-1",
+    "glossary": "psy-developmental",
+    "term_en": "normalization",
+    "term_ru": "нормализация",
+    "pronunciation_ru": "/ˌnɔːməlaɪˈzeɪʃn/; нормалайзэ́йшн",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:inclusion-1",
+    "glossary": "psy-developmental",
+    "term_en": "inclusion",
+    "term_ru": "инклюзия",
+    "pronunciation_ru": "/ɪnˈkluːʒn/; инклю́жн",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:least-restrictive-environment-1",
+    "glossary": "psy-developmental",
+    "term_en": "least restrictive environment",
+    "term_ru": "наименее ограничивающая среда",
+    "pronunciation_ru": "/liːst rɪˈstrɪktɪv ɪnˈvaɪrənmənt/; лист ристри́ктив инва́йрэнмэнт",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:advocacy-group-1",
+    "glossary": "psy-developmental",
+    "term_en": "advocacy group",
+    "term_ru": "правозащитная / адвокационная группа",
+    "pronunciation_ru": "/ˈædvəkəsi ɡruːp/; э́двокэси грууп",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:environmental-support-1",
+    "glossary": "psy-developmental",
+    "term_en": "environmental support",
+    "term_ru": "средовая поддержка",
+    "pronunciation_ru": "/ɪnˌvaɪrənˈmentl səˈpɔːt/; инвайрэнмэ́нтл сапо́рт",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:intermittent-support-1",
+    "glossary": "psy-developmental",
+    "term_en": "intermittent support",
+    "term_ru": "периодическая поддержка",
+    "pronunciation_ru": "/ˌɪntəˈmɪtənt səˈpɔːt/; интэми́тэнт сапо́рт",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:limited-support-1",
+    "glossary": "psy-developmental",
+    "term_en": "limited support",
+    "term_ru": "ограниченная поддержка",
+    "pronunciation_ru": "/ˈlɪmɪtɪd səˈpɔːt/; ли́митид сапо́рт",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:extensive-support-1",
+    "glossary": "psy-developmental",
+    "term_en": "extensive support",
+    "term_ru": "обширная поддержка",
+    "pronunciation_ru": "/ɪkˈstensɪv səˈpɔːt/; икстэ́нсив сапо́рт",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:pervasive-support-1",
+    "glossary": "psy-developmental",
+    "term_en": "pervasive support",
+    "term_ru": "постоянная / всепроникающая поддержка",
+    "pronunciation_ru": "/pəˈveɪsɪv səˈpɔːt/; пэвэ́йсив сапо́рт",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:self-care-1",
+    "glossary": "psy-developmental",
+    "term_en": "self-care",
+    "term_ru": "самообслуживание",
+    "pronunciation_ru": "/ˌself ˈkeə/; сэлф кэа",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:home-living-1",
+    "glossary": "psy-developmental",
+    "term_en": "home living",
+    "term_ru": "бытовые навыки / домашняя жизнь",
+    "pronunciation_ru": "/həʊm ˈlɪvɪŋ/; хоум ли́винг",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:self-direction-1",
+    "glossary": "psy-developmental",
+    "term_en": "self-direction",
+    "term_ru": "самоуправление / самостоятельность",
+    "pronunciation_ru": "/ˌself dəˈrekʃn/; сэлф дирэ́кшн",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:leisure-1",
+    "glossary": "psy-developmental",
+    "term_en": "leisure",
+    "term_ru": "досуг",
+    "pronunciation_ru": "/ˈleʒə/; ле́жэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:nomenclature-1",
+    "glossary": "psy-developmental",
+    "term_en": "nomenclature",
+    "term_ru": "номенклатура",
+    "pronunciation_ru": "/nəˈmeŋklətʃə/; нэмэ́нклэчэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:developmental-milestone-1",
+    "glossary": "psy-developmental",
+    "term_en": "developmental milestone",
+    "term_ru": "этап развития",
+    "pronunciation_ru": "/dɪˌveləpˈmentl ˈmaɪlstəʊn/; дивэ́лэпмэнтл ма́йлстоун",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:sensorimotor-1",
+    "glossary": "psy-developmental",
+    "term_en": "sensorimotor",
+    "term_ru": "сенсомоторный",
+    "pronunciation_ru": "/ˌsensəʊˈməʊtə/; сэнсоумо́утэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:nursing-care-1",
+    "glossary": "psy-developmental",
+    "term_en": "nursing care",
+    "term_ru": "сестринский уход",
+    "pronunciation_ru": "/ˈnɜːsɪŋ keə/; нё́рсинг кэа",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:self-help-skills-1",
+    "glossary": "psy-developmental",
+    "term_en": "self-help skills",
+    "term_ru": "навыки самообслуживания",
+    "pronunciation_ru": "/ˌself ˈhelp skɪlz/; сэлф хэлп скилз",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:vocational-training-1",
+    "glossary": "psy-developmental",
+    "term_en": "vocational training",
+    "term_ru": "профессиональное обучение",
+    "pronunciation_ru": "/vəʊˈkeɪʃənl ˈtreɪnɪŋ/; воукэ́йшэнл трэ́йнинг",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:sheltered-conditions-1",
+    "glossary": "psy-developmental",
+    "term_en": "sheltered conditions",
+    "term_ru": "защищённые / щадящие условия",
+    "pronunciation_ru": "/ˈʃeltəd kənˈdɪʃnz/; шэ́лтэд кэнди́шэнз",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:subaverage-1",
+    "glossary": "psy-developmental",
+    "term_en": "subaverage",
+    "term_ru": "ниже среднего",
+    "pronunciation_ru": "/ˌsʌbˈævərɪdʒ/; сабэ́вэридж",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:vineland-adaptive-behavior-scale-1",
+    "glossary": "psy-developmental",
+    "term_en": "Vineland Adaptive Behavior Scale",
+    "term_ru": "Шкала адаптивного поведения Вайнленд",
+    "pronunciation_ru": "/ˈvaɪnlənd əˈdæptɪv bɪˈheɪvjə skeɪl/; ва́йнлэнд ада́птив бихэ́йвья скэйл",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:adaptive-behavior-composite-1",
+    "glossary": "psy-developmental",
+    "term_en": "adaptive behavior composite",
+    "term_ru": "композитный показатель адаптивного поведения",
+    "pronunciation_ru": "/əˈdæptɪv bɪˈheɪvjə kəmˈpɒzɪt/; ада́птив бихэ́йвья кэмпо́зит",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:fragile-x-syndrome-1",
+    "glossary": "psy-developmental",
+    "term_en": "fragile X syndrome",
+    "term_ru": "синдром ломкой X-хромосомы",
+    "pronunciation_ru": "/ˈfrædʒaɪl eks ˈsɪndrəʊm/; фрэ́джайл экс си́ндроум",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:down-syndrome-1",
+    "glossary": "psy-developmental",
+    "term_en": "Down syndrome",
+    "term_ru": "синдром Дауна",
+    "pronunciation_ru": "/daʊn ˈsɪndrəʊm/; даун си́ндроум",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:prader-willi-syndrome-1",
+    "glossary": "psy-developmental",
+    "term_en": "Prader–Willi syndrome",
+    "term_ru": "синдром Прадера–Вилли",
+    "pronunciation_ru": "/ˈprɑːdə ˈvɪli ˈsɪndrəʊm/; пра́дэ ви́ли си́ндроум",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:borderline-intellectual-functioning-1",
+    "glossary": "psy-developmental",
+    "term_en": "borderline intellectual functioning",
+    "term_ru": "пограничное интеллектуальное функционирование",
+    "pronunciation_ru": "/ˈbɔːdəlaɪn ˌɪntəˈlektʃuəl ˈfʌŋkʃənɪŋ/; бо́дэрлайн интэле́кчуэл фа́нкшэнинг",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:group-home-1",
+    "glossary": "psy-developmental",
+    "term_en": "group home",
+    "term_ru": "дом группового проживания",
+    "pronunciation_ru": "/ɡruːp həʊm/; грууп хоум",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:unspecified-intellectual-disability-1",
+    "glossary": "psy-developmental",
+    "term_en": "unspecified intellectual disability",
+    "term_ru": "неуточнённая интеллектуальная недостаточность",
+    "pronunciation_ru": "/ˌʌnˈspesɪfaɪd ˌɪntəˈlektʃuəl ˌdɪsəˈbɪləti/; анспэ́сифайд интэле́кчуэл дисэби́лити",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:egocentric-thinking-1",
+    "glossary": "psy-developmental",
+    "term_en": "egocentric thinking",
+    "term_ru": "эгоцентрическое мышление",
+    "pronunciation_ru": "/ˌiːɡəʊˈsentrɪk ˈθɪŋkɪŋ/; игоусэ́нтрик фи́нкинг",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:social-assimilation-1",
+    "glossary": "psy-developmental",
+    "term_en": "social assimilation",
+    "term_ru": "социальная ассимиляция",
+    "pronunciation_ru": "/ˈsəʊʃl əˌsɪməˈleɪʃn/; со́ушл эсимэлэ́йшн",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:hyperactivity-1",
+    "glossary": "psy-developmental",
+    "term_en": "hyperactivity",
+    "term_ru": "гиперактивность",
+    "pronunciation_ru": "/ˌhaɪpərækˈtɪvəti/; хайпэракги́вэти",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:low-frustration-tolerance-1",
+    "glossary": "psy-developmental",
+    "term_en": "low frustration tolerance",
+    "term_ru": "низкая толерантность к фрустрации",
+    "pronunciation_ru": "/ləʊ frʌˈstreɪʃn ˈtɒlərəns/; лоу фрастрэ́йшн то́лэрэнс",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:aggression-1",
+    "glossary": "psy-developmental",
+    "term_en": "aggression",
+    "term_ru": "агрессия",
+    "pronunciation_ru": "/əˈɡreʃn/; эгрэ́шн",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:affective-instability-1",
+    "glossary": "psy-developmental",
+    "term_en": "affective instability",
+    "term_ru": "аффективная неустойчивость",
+    "pronunciation_ru": "/əˈfektɪv ˌɪnstəˈbɪləti/; эфэ́ктив инстэби́лэти",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:repetitive-stereotypic-motor-behaviors-1",
+    "glossary": "psy-developmental",
+    "term_en": "repetitive stereotypic motor behaviors",
+    "term_ru": "повторяющиеся стереотипные двигательные поведения",
+    "pronunciation_ru": "/rɪˈpetətɪv ˌsteriəˈtɪpɪk ˈməʊtə bɪˈheɪvjəz/; рипэ́тэтив стэриэти́пик мо́утэ бихэ́йвьяз",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:self-injurious-behavior-1",
+    "glossary": "psy-developmental",
+    "term_en": "self-injurious behavior",
+    "term_ru": "самоповреждающее поведение",
+    "pronunciation_ru": "/ˌself ɪnˈdʒʊəriəs bɪˈheɪvjə/; сэлф инджу́эриэс бихэ́йвья",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:colic-1",
+    "glossary": "psy-developmental",
+    "term_en": "colic",
+    "term_ru": "колики",
+    "pronunciation_ru": "/ˈkɒlɪk/; ко́лик",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:strabismus-1",
+    "glossary": "psy-developmental",
+    "term_en": "strabismus",
+    "term_ru": "косоглазие",
+    "pronunciation_ru": "/strəˈbɪzməs/; стрэби́змэс",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:systolic-heart-murmur-1",
+    "glossary": "psy-developmental",
+    "term_en": "systolic heart murmur",
+    "term_ru": "систолический шум сердца",
+    "pronunciation_ru": "/sɪˈstɒlɪk hɑːt ˈmɜːmə/; систо́лик харт мё́рмэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:mitral-valve-prolapse-1",
+    "glossary": "psy-developmental",
+    "term_en": "mitral valve prolapse",
+    "term_ru": "пролапс митрального клапана",
+    "pronunciation_ru": "/ˈmaɪtrəl vælv ˈprəʊlæps/; ма́йтрэл вэлв про́улэпс",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:cyanotic-1",
+    "glossary": "psy-developmental",
+    "term_en": "cyanotic",
+    "term_ru": "цианотичный",
+    "pronunciation_ru": "/ˌsaɪəˈnɒtɪk/; сайэно́тик",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:developmental-quotient-dq-1",
+    "glossary": "psy-developmental",
+    "term_en": "developmental quotient (DQ)",
+    "term_ru": "коэффициент развития",
+    "pronunciation_ru": "/dɪˌveləpˈmentl ˈkwəʊʃnt/; дивэ́лэпмэнтл куо́шэнт",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:learning-disability-1",
+    "glossary": "psy-developmental",
+    "term_en": "learning disability",
+    "term_ru": "нарушение обучаемости",
+    "pronunciation_ru": "/ˈlɜːnɪŋ ˌdɪsəˈbɪləti/; лё́рнинг дисэби́лити",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:short-term-memory-1",
+    "glossary": "psy-developmental",
+    "term_en": "short-term memory",
+    "term_ru": "кратковременная память",
+    "pronunciation_ru": "/ʃɔːt tɜːm ˈmeməri/; шорт тёрм мэ́мэри",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:long-term-memory-1",
+    "glossary": "psy-developmental",
+    "term_en": "long-term memory",
+    "term_ru": "долговременная память",
+    "pronunciation_ru": "/lɒŋ tɜːm ˈmeməri/; лонг тёрм мэ́мэри",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:expressive-language-1",
+    "glossary": "psy-developmental",
+    "term_en": "expressive language",
+    "term_ru": "экспрессивная речь",
+    "pronunciation_ru": "/ɪkˈspresɪv ˈlæŋɡwɪdʒ/; икспрэ́сив лэ́нгвидж",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:visual-spatial-functioning-1",
+    "glossary": "psy-developmental",
+    "term_en": "visual–spatial functioning",
+    "term_ru": "зрительно-пространственное функционирование",
+    "pronunciation_ru": "/ˈvɪʒuəl ˈspeɪʃl ˈfʌŋkʃənɪŋ/; ви́жуэл спэ́йшл фа́нкшэнинг",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:selective-serotonin-reuptake-inhibitor-ssri-1",
+    "glossary": "psy-developmental",
+    "term_en": "selective serotonin reuptake inhibitor (SSRI)",
+    "term_ru": "селективный ингибитор обратного захвата серотонина",
+    "pronunciation_ru": "/sɪˈlektɪv ˌserəˈtəʊnɪn ˌriːˈʌpteɪk ɪnˈhɪbɪtə/; силэ́ктив сэрэто́нин риа́птэйк инхи́битэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:alexia-1",
+    "glossary": "psy-developmental",
+    "term_en": "alexia",
+    "term_ru": "алексия",
+    "pronunciation_ru": "/əˈleksiə/; элэ́ксиэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:agraphia-1",
+    "glossary": "psy-developmental",
+    "term_en": "agraphia",
+    "term_ru": "аграфия",
+    "pronunciation_ru": "/əˈɡræfiə/; эгрэ́фиэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:aphasia-1",
+    "glossary": "psy-developmental",
+    "term_en": "aphasia",
+    "term_ru": "афазия",
+    "pronunciation_ru": "/əˈfeɪziə/; эфэ́йзиэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:autism-spectrum-disorder-asd-1",
+    "glossary": "psy-developmental",
+    "term_en": "autism spectrum disorder (ASD)",
+    "term_ru": "расстройство аутистического спектра",
+    "pronunciation_ru": "/ˈɔːtɪzəm ˈspektrəm dɪsˈɔːdə/; о́тизэм спэ́ктрэм дисо́рдэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:dementia-1",
+    "glossary": "psy-developmental",
+    "term_en": "dementia",
+    "term_ru": "деменция",
+    "pronunciation_ru": "/dɪˈmenʃə/; димэ́ншэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:comorbidity-1",
+    "glossary": "psy-developmental",
+    "term_en": "comorbidity",
+    "term_ru": "коморбидность",
+    "pronunciation_ru": "/ˌkəʊmɔːˈbɪdəti/; коуморби́дэти",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:attention-deficit-hyperactivity-disorder-adhd-1",
+    "glossary": "psy-developmental",
+    "term_en": "attention-deficit/hyperactivity disorder (ADHD)",
+    "term_ru": "синдром дефицита внимания с гиперактивностью",
+    "pronunciation_ru": "/əˈtenʃn ˈdefɪsɪt ˌhaɪpərækˈtɪvəti dɪsˈɔːdə/; этэ́ншн дэ́фисит хайпэракги́вэти дисо́рдэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:epilepsy-1",
+    "glossary": "psy-developmental",
+    "term_en": "epilepsy",
+    "term_ru": "эпилепсия",
+    "pronunciation_ru": "/ˈepɪlepsi/; э́пилэпси",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:psychopharmacologic-1",
+    "glossary": "psy-developmental",
+    "term_en": "psychopharmacologic",
+    "term_ru": "психофармакологический",
+    "pronunciation_ru": "/ˌsaɪkəʊˌfɑːməkəˈlɒdʒɪk/; сайкоуфармаколо́джик",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:primary-prevention-1",
+    "glossary": "psy-developmental",
+    "term_en": "primary prevention",
+    "term_ru": "первичная профилактика",
+    "pronunciation_ru": "/ˈpraɪməri prɪˈvenʃn/; пра́ймэри привэ́ншн",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:secondary-prevention-1",
+    "glossary": "psy-developmental",
+    "term_en": "secondary prevention",
+    "term_ru": "вторичная профилактика",
+    "pronunciation_ru": "/ˈsekəndri prɪˈvenʃn/; сэ́кэндри привэ́ншн",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:tertiary-prevention-1",
+    "glossary": "psy-developmental",
+    "term_en": "tertiary prevention",
+    "term_ru": "третичная профилактика",
+    "pronunciation_ru": "/ˈtɜːʃəri prɪˈvenʃn/; тё́шэри привэ́ншн",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:phenylalanine-diet-1",
+    "glossary": "psy-developmental",
+    "term_en": "phenylalanine diet",
+    "term_ru": "диета с ограничением фенилаланина",
+    "pronunciation_ru": "/ˌfiːnɪlˈæləniːn ˈdaɪət/; финилэ́лэнин да́йэт",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:genetic-counseling-1",
+    "glossary": "psy-developmental",
+    "term_en": "genetic counseling",
+    "term_ru": "генетическое консультирование",
+    "pronunciation_ru": "/dʒəˈnetɪk ˈkaʊnsəlɪŋ/; джэнэ́тик ка́унсэлинг",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:cognitive-behavioral-therapy-1",
+    "glossary": "psy-developmental",
+    "term_en": "cognitive-behavioral therapy",
+    "term_ru": "когнитивно-поведенческая терапия",
+    "pronunciation_ru": "/ˈkɒɡnətɪv bɪˈheɪvjərəl ˈθerəpi/; ко́гнитив бихэ́йвьэрэл тэ́рэпи",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:positive-reinforcement-1",
+    "glossary": "psy-developmental",
+    "term_en": "positive reinforcement",
+    "term_ru": "положительное подкрепление",
+    "pronunciation_ru": "/ˈpɒzətɪv ˌriːɪnˈfɔːsmənt/; по́зэтив риинфо́рсмэнт",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:psychodynamic-therapy-1",
+    "glossary": "psy-developmental",
+    "term_en": "psychodynamic therapy",
+    "term_ru": "психодинамическая терапия",
+    "pronunciation_ru": "/ˌsaɪkəʊdaɪˈnæmɪk ˈθerəpi/; сайкоудайнэ́мик тэ́рэпи",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:special-olympics-1",
+    "glossary": "psy-developmental",
+    "term_en": "Special Olympics",
+    "term_ru": "Специальная Олимпиада",
+    "pronunciation_ru": "/ˈspeʃl əˈlɪmpɪks/; спэ́шл оли́мпикс",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:antipsychotic-1",
+    "glossary": "psy-developmental",
+    "term_en": "antipsychotic",
+    "term_ru": "антипсихотик",
+    "pronunciation_ru": "/ˌæntisaɪˈkɒtɪk/; антисайко́тик",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:aripiprazole-1",
+    "glossary": "psy-developmental",
+    "term_en": "aripiprazole",
+    "term_ru": "арипипразол",
+    "pronunciation_ru": "/ˌærɪˈpɪprəzəʊl/; эрипи́прэзоул",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:risperidone-1",
+    "glossary": "psy-developmental",
+    "term_en": "risperidone",
+    "term_ru": "рисперидон",
+    "pronunciation_ru": "/rɪˈsperɪdəʊn/; риспэ́ридоун",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:prolactin-1",
+    "glossary": "psy-developmental",
+    "term_en": "prolactin",
+    "term_ru": "пролактин",
+    "pronunciation_ru": "/prəʊˈlæktɪn/; проулэ́ктин",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:extrapyramidal-side-effects-1",
+    "glossary": "psy-developmental",
+    "term_en": "extrapyramidal side effects",
+    "term_ru": "экстрапирамидные побочные эффекты",
+    "pronunciation_ru": "/ˌekstrəpɪˈræmɪdl saɪd ɪˈfekts/; экстрэпирэ́мидл сайд ифэ́ктс",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:anticonvulsant-1",
+    "glossary": "psy-developmental",
+    "term_en": "anticonvulsant",
+    "term_ru": "противосудорожный препарат",
+    "pronunciation_ru": "/ˌæntikənˈvʌlsənt/; антикэнва́лсэнт",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:antioxidant-1",
+    "glossary": "psy-developmental",
+    "term_en": "antioxidant",
+    "term_ru": "антиоксидант",
+    "pronunciation_ru": "/ˌæntiˈɒksɪdənt/; антио́ксидэнт",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:gaba-analog-1",
+    "glossary": "psy-developmental",
+    "term_en": "GABA analog",
+    "term_ru": "аналог ГАМК",
+    "pronunciation_ru": "/ˈɡæbə ˈænəlɒɡ/; гэ́бэ э́нэлог",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:methylphenidate-1",
+    "glossary": "psy-developmental",
+    "term_en": "methylphenidate",
+    "term_ru": "метилфенидат",
+    "pronunciation_ru": "/ˌmeθɪlˈfiːnɪdeɪt/; мэтилфи́нидэйт",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:clonidine-1",
+    "glossary": "psy-developmental",
+    "term_en": "clonidine",
+    "term_ru": "клонидин",
+    "pronunciation_ru": "/ˈklɒnɪdiːn/; кло́нидин",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:atomoxetine-1",
+    "glossary": "psy-developmental",
+    "term_en": "atomoxetine",
+    "term_ru": "атомоксетин",
+    "pronunciation_ru": "/ˌætəˈmɒksətiːn/; этэмо́ксэтин",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:fluoxetine-1",
+    "glossary": "psy-developmental",
+    "term_en": "fluoxetine",
+    "term_ru": "флуоксетин",
+    "pronunciation_ru": "/fluˈɒksətiːn/; флуо́ксэтин",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:fluvoxamine-1",
+    "glossary": "psy-developmental",
+    "term_en": "fluvoxamine",
+    "term_ru": "флувоксамин",
+    "pronunciation_ru": "/fluˈvɒksəmiːn/; флуво́ксэмин",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:paroxetine-1",
+    "glossary": "psy-developmental",
+    "term_en": "paroxetine",
+    "term_ru": "пароксетин",
+    "pronunciation_ru": "/pəˈrɒksətiːn/; пэро́ксэтин",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:sertraline-1",
+    "glossary": "psy-developmental",
+    "term_en": "sertraline",
+    "term_ru": "сертралин",
+    "pronunciation_ru": "/ˈsɜːtrəliːn/; сё́трэлин",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:beta-blocker-1",
+    "glossary": "psy-developmental",
+    "term_en": "beta-blocker",
+    "term_ru": "бета-адреноблокатор",
+    "pronunciation_ru": "/ˈbiːtə ˈblɒkə/; би́тэ бло́кэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:propranolol-1",
+    "glossary": "psy-developmental",
+    "term_en": "propranolol",
+    "term_ru": "пропранолол",
+    "pronunciation_ru": "/prəˈprænəlɒl/; пропрэ́нэлол",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:respite-care-1",
+    "glossary": "psy-developmental",
+    "term_en": "respite care",
+    "term_ru": "временный уход / передышка для семьи",
+    "pronunciation_ru": "/ˈrespaɪt keə/; рэ́спайт кэа",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:individualized-family-service-plan-ifsp-1",
+    "glossary": "psy-developmental",
+    "term_en": "Individualized Family Service Plan (IFSP)",
+    "term_ru": "индивидуальный план услуг для семьи",
+    "pronunciation_ru": "/ˌɪndɪˈvɪdʒuəlaɪzd ˈfæməli ˈsɜːvɪs plæn/; индиви́джуэлайзд фэ́мэли сё́вис плэн",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:individualized-education-plan-iep-1",
+    "glossary": "psy-developmental",
+    "term_en": "Individualized Education Plan (IEP)",
+    "term_ru": "индивидуальный образовательный план",
+    "pronunciation_ru": "/ˌɪndɪˈvɪdʒuəlaɪzd ˌedʒuˈkeɪʃn plæn/; индиви́джуэлайзд эдьюкэ́йшн плэн",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:incidence-1",
+    "glossary": "psy-developmental",
+    "term_en": "incidence",
+    "term_ru": "заболеваемость / частота новых случаев",
+    "pronunciation_ru": "/ˈɪnsɪdəns/; и́нсидэнс",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:etiology-1",
+    "glossary": "psy-developmental",
+    "term_en": "etiology",
+    "term_ru": "этиология",
+    "pronunciation_ru": "/ˌiːtiˈɒlədʒi/; итио́лоджи",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:chromosomal-1",
+    "glossary": "psy-developmental",
+    "term_en": "chromosomal",
+    "term_ru": "хромосомный",
+    "pronunciation_ru": "/ˌkrəʊməˈsəʊməl/; кроумо́усэмэл",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:single-gene-cause-1",
+    "glossary": "psy-developmental",
+    "term_en": "single-gene cause",
+    "term_ru": "моногенная причина",
+    "pronunciation_ru": "/ˈsɪŋɡl dʒiːn kɔːz/; си́нгл джин коз",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:fmr1-gene-1",
+    "glossary": "psy-developmental",
+    "term_en": "FMR1 gene",
+    "term_ru": "ген FMR1",
+    "pronunciation_ru": "/ˌef em ɑːr wʌn dʒiːn/; эф-эм-ар уан джин",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:trisomy-21-1",
+    "glossary": "psy-developmental",
+    "term_en": "trisomy 21",
+    "term_ru": "трисомия 21",
+    "pronunciation_ru": "/ˈtraɪsəmi ˈtwenti wʌn/; тра́йсэми твэ́нти уан",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:mosaicism-1",
+    "glossary": "psy-developmental",
+    "term_en": "mosaicism",
+    "term_ru": "мозаицизм",
+    "pronunciation_ru": "/məʊˈzeɪɪsɪzəm/; моузэ́исизэм",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:nondisjunction-1",
+    "glossary": "psy-developmental",
+    "term_en": "nondisjunction",
+    "term_ru": "нерасхождение хромосом",
+    "pronunciation_ru": "/ˌnɒndɪsˈdʒʌŋkʃn/; нондисджа́нкшн",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:translocation-1",
+    "glossary": "psy-developmental",
+    "term_en": "translocation",
+    "term_ru": "транслокация",
+    "pronunciation_ru": "/ˌtrænsləʊˈkeɪʃn/; трэнслоукэ́йшн",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:karyotype-1",
+    "glossary": "psy-developmental",
+    "term_en": "karyotype",
+    "term_ru": "кариотип",
+    "pronunciation_ru": "/ˈkæriətaɪp/; кэ́риотайп",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:microarray-1",
+    "glossary": "psy-developmental",
+    "term_en": "microarray",
+    "term_ru": "микроматрица",
+    "pronunciation_ru": "/ˈmaɪkrəʊəreɪ/; ма́йкроуэрэй",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:copy-number-variant-cnv-1",
+    "glossary": "psy-developmental",
+    "term_en": "copy number variant (CNV)",
+    "term_ru": "вариация числа копий",
+    "pronunciation_ru": "/ˈkɒpi ˈnʌmbə ˈveəriənt/; ко́пи на́мбэ вэ́риэнт",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:behavioral-phenotype-1",
+    "glossary": "psy-developmental",
+    "term_en": "behavioral phenotype",
+    "term_ru": "поведенческий фенотип",
+    "pronunciation_ru": "/bɪˈheɪvjərəl ˈfiːnətaɪp/; бихэ́йвьэрэл фи́нотайп",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:hyperphagia-1",
+    "glossary": "psy-developmental",
+    "term_en": "hyperphagia",
+    "term_ru": "гиперфагия",
+    "pronunciation_ru": "/ˌhaɪpəˈfeɪdʒiə/; хайпэфэ́йджиэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:obesity-1",
+    "glossary": "psy-developmental",
+    "term_en": "obesity",
+    "term_ru": "ожирение",
+    "pronunciation_ru": "/əʊˈbiːsəti/; оуби́сэти",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:epicanthal-folds-1",
+    "glossary": "psy-developmental",
+    "term_en": "epicanthal folds",
+    "term_ru": "эпикантальные складки",
+    "pronunciation_ru": "/ˌepɪˈkænθl fəʊldz/; эпикэ́нтэл фоулдз",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:hypotonia-1",
+    "glossary": "psy-developmental",
+    "term_en": "hypotonia",
+    "term_ru": "гипотония",
+    "pronunciation_ru": "/ˌhaɪpəˈtəʊniə/; хайпэто́ниэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:palpebral-fissure-1",
+    "glossary": "psy-developmental",
+    "term_en": "palpebral fissure",
+    "term_ru": "глазная щель",
+    "pronunciation_ru": "/ˈpælpəbrəl ˈfɪʃə/; пэ́лпэбрэл фи́шэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:moro-reflex-1",
+    "glossary": "psy-developmental",
+    "term_en": "Moro reflex",
+    "term_ru": "рефлекс Моро",
+    "pronunciation_ru": "/ˈmɔːrəʊ ˈriːfleks/; мо́уроу ри́флекс",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:neurofibrillary-tangles-1",
+    "glossary": "psy-developmental",
+    "term_en": "neurofibrillary tangles",
+    "term_ru": "нейрофибриллярные клубки",
+    "pronunciation_ru": "/ˌnjʊərəʊˈfaɪbrɪləri ˈtæŋɡlz/; ньюроуфа́йбрилэри тэ́нглз",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:senile-plaques-1",
+    "glossary": "psy-developmental",
+    "term_en": "senile plaques",
+    "term_ru": "сенильные бляшки",
+    "pronunciation_ru": "/ˈsiːnaɪl plɑːks/; си́найл плэкс",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:macroorchidism-1",
+    "glossary": "psy-developmental",
+    "term_en": "macroorchidism",
+    "term_ru": "макроорхидизм",
+    "pronunciation_ru": "/ˌmækrəʊˈɔːkɪdɪzəm/; макроуо́ркидизэм",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:perseverative-speech-1",
+    "glossary": "psy-developmental",
+    "term_en": "perseverative speech",
+    "term_ru": "персеверативная речь",
+    "pronunciation_ru": "/pəˈsevərətɪv spiːtʃ/; пэсэ́вэрэтив спич",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:hypogonadism-1",
+    "glossary": "psy-developmental",
+    "term_en": "hypogonadism",
+    "term_ru": "гипогонадизм",
+    "pronunciation_ru": "/ˌhaɪpəʊˈɡəʊnədɪzəm/; хайпоуго́унэдизэм",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:cri-du-chat-syndrome-1",
+    "glossary": "psy-developmental",
+    "term_en": "cri-du-chat syndrome",
+    "term_ru": "синдром кошачьего крика",
+    "pronunciation_ru": "/ˌkriː duː ˈʃɑː ˈsɪndrəʊm/; кри-ду-ша си́ндроум",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:phenylketonuria-pku-1",
+    "glossary": "psy-developmental",
+    "term_en": "phenylketonuria (PKU)",
+    "term_ru": "фенилкетонурия",
+    "pronunciation_ru": "/ˌfiːnɪlˌkiːtəˈnjʊəriə/; финилкитоню́риэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:phenylalanine-hydroxylase-1",
+    "glossary": "psy-developmental",
+    "term_en": "phenylalanine hydroxylase",
+    "term_ru": "фенилаланингидроксилаза",
+    "pronunciation_ru": "/ˌfiːnɪlˈæləniːn haɪˈdrɒksɪleɪz/; финилэ́лэнин хайдро́ксилэйз",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:hyperphenylalaninemia-1",
+    "glossary": "psy-developmental",
+    "term_en": "hyperphenylalaninemia",
+    "term_ru": "гиперфенилаланинемия",
+    "pronunciation_ru": "/ˌhaɪpəˌfiːnɪlˌæləniːˈniːmiə/; хайпэфинилэлэнинэ́миэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:guthrie-inhibition-assay-1",
+    "glossary": "psy-developmental",
+    "term_en": "Guthrie inhibition assay",
+    "term_ru": "тест подавления Гатри",
+    "pronunciation_ru": "/ˈɡʌθri ˌɪnhɪˈbɪʃn əˈseɪ/; га́сри инхиби́шн эсэ́й",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:rett-syndrome-1",
+    "glossary": "psy-developmental",
+    "term_en": "Rett syndrome",
+    "term_ru": "синдром Ретта",
+    "pronunciation_ru": "/ret ˈsɪndrəʊm/; рэт си́ндроум",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:ataxia-1",
+    "glossary": "psy-developmental",
+    "term_en": "ataxia",
+    "term_ru": "атаксия",
+    "pronunciation_ru": "/əˈtæksiə/; этэ́ксиэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:facial-grimacing-1",
+    "glossary": "psy-developmental",
+    "term_en": "facial grimacing",
+    "term_ru": "гримасничанье",
+    "pronunciation_ru": "/ˈfeɪʃl ˈɡrɪməsɪŋ/; фэ́йшл гри́мэсинг",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:teeth-grinding-1",
+    "glossary": "psy-developmental",
+    "term_en": "teeth-grinding",
+    "term_ru": "скрежет зубами / бруксизм",
+    "pronunciation_ru": "/tiːθ ˈɡraɪndɪŋ/; тиθ гра́йндинг",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:hyperventilation-1",
+    "glossary": "psy-developmental",
+    "term_en": "hyperventilation",
+    "term_ru": "гипервентиляция",
+    "pronunciation_ru": "/ˌhaɪpəˌventɪˈleɪʃn/; хайпэвэнтилэ́йшн",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:scoliosis-1",
+    "glossary": "psy-developmental",
+    "term_en": "scoliosis",
+    "term_ru": "сколиоз",
+    "pronunciation_ru": "/ˌskəʊliˈəʊsɪs/; скоулио́усис",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:spasticity-1",
+    "glossary": "psy-developmental",
+    "term_en": "spasticity",
+    "term_ru": "спастичность",
+    "pronunciation_ru": "/spæˈstɪsəti/; спэсти́сэти",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:dopaminergic-nigrostriatal-system-1",
+    "glossary": "psy-developmental",
+    "term_en": "dopaminergic nigrostriatal system",
+    "term_ru": "дофаминергическая нигростриарная система",
+    "pronunciation_ru": "/ˌdəʊpəmɪˈnɜːdʒɪk ˌnaɪɡrəʊstraɪˈeɪtl ˈsɪstəm/; доупэминё́рджик найгроустрайэ́йтл си́стэм",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:neurofibromatosis-1",
+    "glossary": "psy-developmental",
+    "term_en": "neurofibromatosis",
+    "term_ru": "нейрофиброматоз",
+    "pronunciation_ru": "/ˌnjʊərəʊˌfaɪbrəʊməˈtəʊsɪs/; ньюроуфайброумэто́усис",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:caf-au-lait-spots-1",
+    "glossary": "psy-developmental",
+    "term_en": "café-au-lait spots",
+    "term_ru": "пятна цвета кофе с молоком",
+    "pronunciation_ru": "/ˌkæfeɪ əʊ ˈleɪ spɒts/; кэфэ́й оу лэ́й спотс",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:neurofibroma-1",
+    "glossary": "psy-developmental",
+    "term_en": "neurofibroma",
+    "term_ru": "нейрофиброма",
+    "pronunciation_ru": "/ˌnjʊərəʊfaɪˈbrəʊmə/; ньюроуфайбро́умэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:optic-glioma-1",
+    "glossary": "psy-developmental",
+    "term_en": "optic glioma",
+    "term_ru": "глиома зрительного нерва",
+    "pronunciation_ru": "/ˈɒptɪk ɡlaɪˈəʊmə/; о́птик глайо́умэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:acoustic-neuroma-1",
+    "glossary": "psy-developmental",
+    "term_en": "acoustic neuroma",
+    "term_ru": "акустическая неврома",
+    "pronunciation_ru": "/əˈkuːstɪk njʊəˈrəʊmə/; эку́стик ньюро́умэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:tuberous-sclerosis-1",
+    "glossary": "psy-developmental",
+    "term_en": "tuberous sclerosis",
+    "term_ru": "туберозный склероз",
+    "pronunciation_ru": "/ˈtjuːbərəs skləˈrəʊsɪs/; тью́бэрэс склэро́усис",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:adenoma-sebaceum-1",
+    "glossary": "psy-developmental",
+    "term_en": "adenoma sebaceum",
+    "term_ru": "аденома сальных желёз",
+    "pronunciation_ru": "/ˌædɪˈnəʊmə sɪˈbeɪsiəm/; эдино́умэ сибэ́йсиэм",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:ash-leaf-spot-1",
+    "glossary": "psy-developmental",
+    "term_en": "ash-leaf spot",
+    "term_ru": "пятно в форме листа ясеня",
+    "pronunciation_ru": "/ˈæʃ liːf spɒt/; эш лиф спот",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:childhood-disintegrative-disorder-1",
+    "glossary": "psy-developmental",
+    "term_en": "childhood disintegrative disorder",
+    "term_ru": "дезинтегративное расстройство детского возраста",
+    "pronunciation_ru": "/ˈtʃaɪldhʊd dɪsˈɪntɪɡreɪtɪv dɪsˈɔːdə/; ча́йлдхуд диси́нтэгрэйтив дисо́рдэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:lesch-nyhan-syndrome-1",
+    "glossary": "psy-developmental",
+    "term_en": "Lesch–Nyhan syndrome",
+    "term_ru": "синдром Леша–Нихана",
+    "pronunciation_ru": "/leʃ ˈnaɪhæn ˈsɪndrəʊm/; леш на́йхэн си́ндроум",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:choreoathetosis-1",
+    "glossary": "psy-developmental",
+    "term_en": "choreoathetosis",
+    "term_ru": "хореоатетоз",
+    "pronunciation_ru": "/ˌkɒriəʊˌæθəˈtəʊsɪs/; кориоуэθэто́усис",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:adrenoleukodystrophy-1",
+    "glossary": "psy-developmental",
+    "term_en": "adrenoleukodystrophy",
+    "term_ru": "адренолейкодистрофия",
+    "pronunciation_ru": "/əˌdriːnəʊˌluːkəʊˈdɪstrəfi/; эдриноулукоуди́стрэфи",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:demyelination-1",
+    "glossary": "psy-developmental",
+    "term_en": "demyelination",
+    "term_ru": "демиелинизация",
+    "pronunciation_ru": "/diːˌmaɪəlɪˈneɪʃn/; димайэлинэ́йшн",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:maple-syrup-urine-disease-1",
+    "glossary": "psy-developmental",
+    "term_en": "maple syrup urine disease",
+    "term_ru": "болезнь кленового сиропа",
+    "pronunciation_ru": "/ˈmeɪpl ˈsɪrəp ˈjʊərɪn dɪˈziːz/; мэ́йпл си́рэп ю́эрин дизи́з",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:leucine-1",
+    "glossary": "psy-developmental",
+    "term_en": "leucine",
+    "term_ru": "лейцин",
+    "pronunciation_ru": "/ˈluːsiːn/; лу́син",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:isoleucine-1",
+    "glossary": "psy-developmental",
+    "term_en": "isoleucine",
+    "term_ru": "изолейцин",
+    "pronunciation_ru": "/ˌaɪsəʊˈluːsiːn/; айсоулу́син",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:valine-1",
+    "glossary": "psy-developmental",
+    "term_en": "valine",
+    "term_ru": "валин",
+    "pronunciation_ru": "/ˈvæliːn/; вэ́лин",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:rubella-1",
+    "glossary": "psy-developmental",
+    "term_en": "rubella",
+    "term_ru": "краснуха",
+    "pronunciation_ru": "/ruːˈbelə/; рубэ́лэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:cytomegalic-inclusion-disease-1",
+    "glossary": "psy-developmental",
+    "term_en": "cytomegalic inclusion disease",
+    "term_ru": "цитомегаловирусная болезнь с включениями",
+    "pronunciation_ru": "/ˌsaɪtəʊməˈɡælɪk ɪnˈkluːʒn dɪˈziːz/; сайтоумэгэ́лик инклю́жн дизи́з",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:hepatosplenomegaly-1",
+    "glossary": "psy-developmental",
+    "term_en": "hepatosplenomegaly",
+    "term_ru": "гепатоспленомегалия",
+    "pronunciation_ru": "/ˌhepətəʊˌspliːnəʊˈmeɡəli/; хэпэтоусплиноумэ́гэли",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:intracerebral-calcification-1",
+    "glossary": "psy-developmental",
+    "term_en": "intracerebral calcification",
+    "term_ru": "внутримозговая кальцификация",
+    "pronunciation_ru": "/ˌɪntrəˈserəbrəl ˌkælsɪfɪˈkeɪʃn/; интрэсэ́рэбрэл кэлсификэ́йшн",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:toxoplasmosis-1",
+    "glossary": "psy-developmental",
+    "term_en": "toxoplasmosis",
+    "term_ru": "токсоплазмоз",
+    "pronunciation_ru": "/ˌtɒksəʊplæzˈməʊsɪs/; токсоуплэзмо́усис",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:chorioretinitis-1",
+    "glossary": "psy-developmental",
+    "term_en": "chorioretinitis",
+    "term_ru": "хориоретинит",
+    "pronunciation_ru": "/ˌkɔːriəʊˌretɪˈnaɪtɪs/; кориоурэтина́йтис",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:herpes-simplex-1",
+    "glossary": "psy-developmental",
+    "term_en": "herpes simplex",
+    "term_ru": "простой герпес",
+    "pronunciation_ru": "/ˈhɜːpiːz ˈsɪmpleks/; хё́рпиз си́мплэкс",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:human-immunodeficiency-virus-hiv-1",
+    "glossary": "psy-developmental",
+    "term_en": "human immunodeficiency virus (HIV)",
+    "term_ru": "вирус иммунодефицита человека",
+    "pronunciation_ru": "/ˈhjuːmən ˌɪmjʊnəʊdɪˈfɪʃnsi ˈvaɪrəs/; хью́мэн иммьюноудифи́шэнси ва́йрэс",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:zidovudine-zdv-1",
+    "glossary": "psy-developmental",
+    "term_en": "zidovudine (ZDV)",
+    "term_ru": "зидовудин",
+    "pronunciation_ru": "/zaɪˈdɒvjudiːn/; зайдо́вьюдин",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:fetal-alcohol-syndrome-fas-1",
+    "glossary": "psy-developmental",
+    "term_en": "fetal alcohol syndrome (FAS)",
+    "term_ru": "фетальный алкогольный синдром",
+    "pronunciation_ru": "/ˈfiːtl ˈælkəhɒl ˈsɪndrəʊm/; фи́тл э́лкэхол си́ндроум",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:dysmorphism-1",
+    "glossary": "psy-developmental",
+    "term_en": "dysmorphism",
+    "term_ru": "дизморфизм",
+    "pronunciation_ru": "/dɪsˈmɔːfɪzəm/; дисмо́рфизэм",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:philtrum-1",
+    "glossary": "psy-developmental",
+    "term_en": "philtrum",
+    "term_ru": "фильтрум / желобок верхней губы",
+    "pronunciation_ru": "/ˈfɪltrəm/; фи́лтрэм",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:midface-hypoplasia-1",
+    "glossary": "psy-developmental",
+    "term_en": "midface hypoplasia",
+    "term_ru": "гипоплазия средней зоны лица",
+    "pronunciation_ru": "/ˈmɪdfeɪs ˌhaɪpəʊˈpleɪziə/; ми́дфэйс хайпоуплэ́йзиэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:opioid-withdrawal-1",
+    "glossary": "psy-developmental",
+    "term_en": "opioid withdrawal",
+    "term_ru": "опиоидная абстиненция",
+    "pronunciation_ru": "/ˈəʊpiɔɪd wɪðˈdrɔːəl/; о́пиоид уиθдро́уэл",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:cocaine-intoxication-1",
+    "glossary": "psy-developmental",
+    "term_en": "cocaine intoxication",
+    "term_ru": "кокаиновая интоксикация",
+    "pronunciation_ru": "/kəʊˈkeɪn ɪnˌtɒksɪˈkeɪʃn/; коукэ́йн интоксикэ́йшн",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:toxemia-of-pregnancy-1",
+    "glossary": "psy-developmental",
+    "term_en": "toxemia of pregnancy",
+    "term_ru": "токсикоз беременности",
+    "pronunciation_ru": "/tɒkˈsiːmiə əv ˈpreɡnənsi/; токси́миэ ов прэ́гнэнси",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:placenta-previa-1",
+    "glossary": "psy-developmental",
+    "term_en": "placenta previa",
+    "term_ru": "предлежание плаценты",
+    "pronunciation_ru": "/pləˈsentə ˈpriːviə/; плэсэ́нтэ при́виэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:anoxia-1",
+    "glossary": "psy-developmental",
+    "term_en": "anoxia",
+    "term_ru": "аноксия",
+    "pronunciation_ru": "/æˈnɒksiə/; эно́ксиэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:intracranial-hemorrhage-1",
+    "glossary": "psy-developmental",
+    "term_en": "intracranial hemorrhage",
+    "term_ru": "внутричерепное кровоизлияние",
+    "pronunciation_ru": "/ˌɪntrəˈkreɪniəl ˈhemərɪdʒ/; интрэкрэ́йниэл хэ́мэридж",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:cerebral-ischemia-1",
+    "glossary": "psy-developmental",
+    "term_en": "cerebral ischemia",
+    "term_ru": "ишемия мозга",
+    "pronunciation_ru": "/ˈserəbrəl ɪˈskiːmiə/; сэ́рэбрэл иски́миэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:encephalitis-1",
+    "glossary": "psy-developmental",
+    "term_en": "encephalitis",
+    "term_ru": "энцефалит",
+    "pronunciation_ru": "/enˌsefəˈlaɪtɪs/; энсэфэла́йтис",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:meningitis-1",
+    "glossary": "psy-developmental",
+    "term_en": "meningitis",
+    "term_ru": "менингит",
+    "pronunciation_ru": "/ˌmenɪnˈdʒaɪtɪs/; мэнинжа́йтис",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:subacute-sclerosing-panencephalitis-1",
+    "glossary": "psy-developmental",
+    "term_en": "subacute sclerosing panencephalitis",
+    "term_ru": "подострый склерозирующий панэнцефалит",
+    "pronunciation_ru": "/ˌsʌbəˈkjuːt skləˈrəʊsɪŋ ˌpænenˌsefəˈlaɪtɪs/; сабэкью́т склэро́усинг пэнэнсэфэла́йтис",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:shaken-baby-syndrome-1",
+    "glossary": "psy-developmental",
+    "term_en": "shaken baby syndrome",
+    "term_ru": "синдром встряхнутого ребёнка",
+    "pronunciation_ru": "/ˈʃeɪkən ˈbeɪbi ˈsɪndrəʊm/; шэ́йкэн бэ́йби си́ндроум",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:asphyxia-1",
+    "glossary": "psy-developmental",
+    "term_en": "asphyxia",
+    "term_ru": "асфиксия",
+    "pronunciation_ru": "/æsˈfɪksiə/; эсфи́ксиэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:lead-intoxication-1",
+    "glossary": "psy-developmental",
+    "term_en": "lead intoxication",
+    "term_ru": "свинцовая интоксикация",
+    "pronunciation_ru": "/led ɪnˌtɒksɪˈkeɪʃn/; лед интоксикэ́йшн",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:posttraumatic-stress-disorder-ptsd-1",
+    "glossary": "psy-developmental",
+    "term_en": "posttraumatic stress disorder (PTSD)",
+    "term_ru": "посттравматическое стрессовое расстройство",
+    "pronunciation_ru": "/ˌpəʊsttrɔːˈmætɪk stres dɪsˈɔːdə/; поусттро́мэтик стрэс дисо́рдэ",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psy-developmental:failure-to-thrive-1",
+    "glossary": "psy-developmental",
+    "term_en": "failure to thrive",
+    "term_ru": "задержка роста и развития / синдром отсутствия прибавки в весе",
+    "pronunciation_ru": "/ˈfeɪljə tə θraɪv/; фэ́йлье ту θрайв",
+    "definition_ru": "",
+    "tags": [
+      "intellectual-development",
+      "neurodevelopment"
+    ],
+    "related": []
+  }
+]
