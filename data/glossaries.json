@@ -1,56 +1,242 @@
 {
-  "glossaries": [
+  "version": 2,
+  "disciplines": [
     {
-      "id": "pelvis",
-      "name_en": "Pelvis & Pelvic Floor",
-      "name_ru": "Таз и тазовое дно"
+      "id": "propedeutics",
+      "name": "Пропедевтика",
+      "subtitle": "INTERNAL MEDICINE",
+      "icon": "🩺",
+      "color": "#3568f2",
+      "topics": [
+        {
+          "id": "prop-general",
+          "name": "Общий осмотр",
+          "short": "ОСМОТР",
+          "icon": "👁️",
+          "color": "#e95145",
+          "file": "terms/prop-general.json"
+        },
+        {
+          "id": "prop-respiratory",
+          "name": "Дыхательная система",
+          "short": "ДЫХАНИЕ",
+          "icon": "🫁",
+          "color": "#3568f2",
+          "file": "terms/prop-respiratory.json"
+        },
+        {
+          "id": "prop-cardiovascular",
+          "name": "Сердечно-сосудистая система",
+          "short": "СЕРДЦЕ",
+          "icon": "❤️",
+          "color": "#63bd6b",
+          "file": "terms/prop-cardiovascular.json"
+        },
+        {
+          "id": "prop-digestive",
+          "name": "Пищеварительная система",
+          "short": "ЖКТ",
+          "icon": "🍽️",
+          "color": "#f4ca45",
+          "file": "terms/prop-digestive.json"
+        },
+        {
+          "id": "prop-urinary",
+          "name": "Мочевыделительная система",
+          "short": "ПОЧКИ",
+          "icon": "🧪",
+          "color": "#e95145",
+          "file": "terms/prop-urinary.json"
+        }
+      ]
     },
     {
-      "id": "vulva",
-      "name_en": "Vulva",
-      "name_ru": "Вульва — наружные половые органы"
+      "id": "obgyn",
+      "name": "Акушерство и гинекология",
+      "subtitle": "OBSTETRICS & GYNECOLOGY",
+      "icon": "🤰",
+      "color": "#e95145",
+      "topics": [
+        {
+          "id": "obgyn-pelvis",
+          "name": "Таз и тазовое дно",
+          "short": "ТАЗ",
+          "icon": "🦴",
+          "color": "#3568f2",
+          "legacy": [
+            "pelvis"
+          ]
+        },
+        {
+          "id": "obgyn-vulva",
+          "name": "Вульва",
+          "short": "ВУЛЬВА",
+          "icon": "🌸",
+          "color": "#e95145",
+          "legacy": [
+            "vulva"
+          ]
+        },
+        {
+          "id": "obgyn-vagina",
+          "name": "Влагалище",
+          "short": "ВЛАГАЛИЩЕ",
+          "icon": "🌺",
+          "color": "#63bd6b",
+          "legacy": [
+            "vagina"
+          ]
+        },
+        {
+          "id": "obgyn-uterus",
+          "name": "Матка и эндометрий",
+          "short": "МАТКА",
+          "icon": "🩷",
+          "color": "#3568f2",
+          "legacy": [
+            "uterus"
+          ]
+        },
+        {
+          "id": "obgyn-cervix",
+          "name": "Шейка матки",
+          "short": "ШЕЙКА",
+          "icon": "🔴",
+          "color": "#f0a52e",
+          "legacy": [
+            "cervix"
+          ]
+        },
+        {
+          "id": "obgyn-tubes",
+          "name": "Маточные трубы",
+          "short": "ТРУБЫ",
+          "icon": "〰️",
+          "color": "#63bd6b",
+          "legacy": [
+            "tubes"
+          ]
+        },
+        {
+          "id": "obgyn-ovaries",
+          "name": "Яичники",
+          "short": "ЯИЧНИКИ",
+          "icon": "🥚",
+          "color": "#a65bc5",
+          "legacy": [
+            "ovaries"
+          ]
+        },
+        {
+          "id": "obgyn-cycle",
+          "name": "Цикл и гормоны",
+          "short": "ЦИКЛ",
+          "icon": "🗓️",
+          "color": "#f4ca45",
+          "legacy": [
+            "cycle"
+          ]
+        },
+        {
+          "id": "obgyn-obstetrics",
+          "name": "Беременность и роды",
+          "short": "АКУШЕРСТВО",
+          "icon": "🤱",
+          "color": "#e95145",
+          "file": "terms/obgyn-obstetrics.json"
+        }
+      ]
     },
     {
-      "id": "vagina",
-      "name_en": "Vagina",
-      "name_ru": "Влагалище"
-    },
-    {
-      "id": "uterus",
-      "name_en": "Uterus & Endometrium",
-      "name_ru": "Матка и эндометрий"
-    },
-    {
-      "id": "cervix",
-      "name_en": "Cervix",
-      "name_ru": "Шейка матки"
-    },
-    {
-      "id": "tubes",
-      "name_en": "Fallopian Tubes",
-      "name_ru": "Маточные трубы"
-    },
-    {
-      "id": "ovaries",
-      "name_en": "Ovaries",
-      "name_ru": "Яичники"
-    },
-    {
-      "id": "cycle",
-      "name_en": "Cycle & Hormonal Regulation",
-      "name_ru": "Менструальный цикл и гормоны"
+      "id": "psychiatry",
+      "name": "Психиатрия",
+      "subtitle": "PSYCHIATRY",
+      "icon": "🧠",
+      "color": "#63bd6b",
+      "topics": [
+        {
+          "id": "psy-mental",
+          "name": "Психический статус",
+          "short": "СТАТУС",
+          "icon": "🧠",
+          "color": "#3568f2",
+          "file": "terms/psy-mental.json"
+        },
+        {
+          "id": "psy-symptoms",
+          "name": "Симптомы и синдромы",
+          "short": "СИМПТОМЫ",
+          "icon": "💭",
+          "color": "#e95145",
+          "file": "terms/psy-symptoms.json"
+        },
+        {
+          "id": "psy-disorders",
+          "name": "Психические расстройства",
+          "short": "РАССТРОЙСТВА",
+          "icon": "🧩",
+          "color": "#63bd6b",
+          "file": "terms/psy-disorders.json"
+        },
+        {
+          "id": "psy-diagnostics",
+          "name": "Диагностика",
+          "short": "ДИАГНОСТИКА",
+          "icon": "📋",
+          "color": "#f4ca45",
+          "file": "terms/psy-diagnostics.json"
+        },
+        {
+          "id": "psy-treatment",
+          "name": "Лечение и препараты",
+          "short": "ЛЕЧЕНИЕ",
+          "icon": "💊",
+          "color": "#3568f2",
+          "file": "terms/psy-treatment.json"
+        }
+      ]
     }
   ],
-  "term_files": [
-    "terms/pelvis-a.json",
-    "terms/pelvis-b.json",
-    "terms/vulva.json",
-    "terms/vagina.json",
-    "terms/uterus-a.json",
-    "terms/uterus-b.json",
-    "terms/cervix.json",
-    "terms/tubes.json",
-    "terms/ovaries.json",
-    "terms/cycle.json"
+  "legacy_files": [
+    {
+      "file": "terms/pelvis-a.json",
+      "legacy": "pelvis"
+    },
+    {
+      "file": "terms/pelvis-b.json",
+      "legacy": "pelvis"
+    },
+    {
+      "file": "terms/vulva.json",
+      "legacy": "vulva"
+    },
+    {
+      "file": "terms/vagina.json",
+      "legacy": "vagina"
+    },
+    {
+      "file": "terms/uterus-a.json",
+      "legacy": "uterus"
+    },
+    {
+      "file": "terms/uterus-b.json",
+      "legacy": "uterus"
+    },
+    {
+      "file": "terms/cervix.json",
+      "legacy": "cervix"
+    },
+    {
+      "file": "terms/tubes.json",
+      "legacy": "tubes"
+    },
+    {
+      "file": "terms/ovaries.json",
+      "legacy": "ovaries"
+    },
+    {
+      "file": "terms/cycle.json",
+      "legacy": "cycle"
+    }
   ]
 }
