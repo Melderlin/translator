@@ -3,50 +3,45 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, user-scalable=yes, viewport-fit=cover">
-  <meta name="theme-color" content="#172b46">
-  <meta name="description" content="Translator Dream Tool — быстрый англо-русский медицинский глоссарий для живого перевода.">
-  <title>Translator Dream Tool</title>
+  <meta name="theme-color" content="#3568f2">
+  <meta name="description" content="Быстрый медицинский глоссарий для синхронного перевода: пропедевтика, акушерство и гинекология, психиатрия.">
+  <title>Translator Dream Tool — медицинские глоссарии</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="sticky-shell">
-    <div class="brand-row">
-      <div class="brand-lockup">
-        <strong>Translator Dream Tool</strong>
-        <span class="brand-subtitle">FEMALE REPRODUCTIVE SYSTEM</span>
+  <header class="app-header">
+    <div class="hero">
+      <div class="hero-top">
+        <div class="brand"><span class="brand-mark">✚</span><div><strong>TRANSLATOR</strong><small>MEDICAL QUICK GLOSSARY</small></div></div>
+        <span class="live-pill"><i></i> LIVE MODE</span>
       </div>
-      <button class="all-button" type="button" data-action="all">Все разделы</button>
+      <h1>Найди термин.<br><b>Продолжай перевод.</b></h1>
+      <p>Выбери дисциплину → тему → термин. Без строки поиска и лишних действий.</p>
     </div>
-    <nav id="section-nav" class="section-nav" aria-label="Быстрое переключение раздела"></nav>
-    <div class="micro-hint" id="micro-hint">Быстрый режим: цветной раздел → буква → термин. Нажмите строку для перевода и подсказки.</div>
+    <div class="discipline-wrap">
+      <div class="eyebrow">01 / ДИСЦИПЛИНА</div>
+      <nav id="discipline-nav" class="discipline-nav" aria-label="Выбор дисциплины"></nav>
+    </div>
   </header>
-
-  <main class="page-wrap" id="app">
-    <p id="status" class="status" role="status" aria-live="polite">Загрузка глоссария…</p>
-    <div id="workspace" hidden>
-      <section class="view-heading" id="view-heading">
-        <div class="view-title-row">
-          <div>
-            <h1 id="view-title">Все термины</h1>
-            <p id="view-summary" class="view-summary"></p>
-          </div>
-          <button type="button" class="clear-filter" id="clear-filter" data-action="clear-filter" hidden>Снять тег ×</button>
-        </div>
-        <div class="letter-section">
-          <div class="letter-label">БЫСТРЫЙ ПЕРЕХОД ПО БУКВЕ</div>
-          <div id="letter-nav" class="letter-nav" aria-label="Переход к букве"></div>
-        </div>
-      </section>
-      <div id="term-list" class="term-list" aria-live="polite"></div>
-      <p id="empty" class="empty" hidden>В этом разделе нет терминов с такими условиями. Выберите другую букву или раздел.</p>
-      <div class="bottom-tools">
-        <button class="bottom-top" type="button" data-action="top">↑ К разделам</button>
-        <div id="bottom-nav" class="section-nav bottom-nav" aria-label="Переключение раздела внизу страницы"></div>
-        <p class="bottom-hint">Совет: выбери раздел и букву; термин открывается одним нажатием. Связанные слова ведут прямо в другой раздел.</p>
+  <main id="app" class="page">
+    <p id="status" class="status">Загружаю глоссарии…</p>
+    <section id="topic-screen" hidden>
+      <div class="section-heading"><div><div class="eyebrow">02 / ТЕМА ЗАНЯТИЯ</div><h2 id="discipline-title">Выбери тему</h2><p id="discipline-description">Тематические глоссарии этой дисциплины</p></div><span class="step-bubble">02</span></div>
+      <div id="topic-grid" class="topic-grid"></div>
+      <div class="tip-strip"><span>⚡</span><span>Подсказка: выбери тему заранее до начала перевода — дальше слова открываются в один тап.</span></div>
+    </section>
+    <section id="glossary-screen" hidden>
+      <div class="glossary-toolbar">
+        <button id="back-topics" class="back-button" type="button">← Все темы</button>
+        <span id="current-discipline" class="context-chip"></span>
       </div>
-    </div>
+      <div class="section-heading compact"><div><div class="eyebrow">03 / БЫСТРЫЙ ГЛОССАРИЙ</div><h2 id="topic-title"></h2><p id="topic-summary"></p></div><span class="step-bubble">03</span></div>
+      <div class="letter-panel"><div class="letter-title">ПЕРЕХОД ПО ПЕРВОЙ БУКВЕ <small>без поиска</small></div><div id="letter-nav" class="letter-nav"></div></div>
+      <div id="term-list" class="term-list"></div>
+      <p id="empty" class="empty" hidden>В этой теме пока нет терминов. Добавь записи в JSON-файл темы.</p>
+    </section>
   </main>
-  <noscript><p class="status">Для работы глоссария необходимо включить JavaScript.</p></noscript>
+  <footer><span>TRANSLATOR DREAM TOOL</span><span>FAST · VISUAL · OFFLINE-FRIENDLY</span></footer>
   <script src="app.js"></script>
 </body>
 </html>
