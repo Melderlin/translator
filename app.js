@@ -70,7 +70,7 @@
     for(i=0;i<jobs.length;i++)(function(index){var x=new XMLHttpRequest();x.open("GET","data/"+jobs[index].file,true);x.onreadystatechange=function(){if(x.readyState!==4||failed)return;if(x.status>=200&&x.status<300){try{parts[index]=JSON.parse(x.responseText);pending--;if(!pending)finish(jobs);}catch(err){failed=true;status.innerHTML="Ошибка данных "+esc(jobs[index].file)+": "+esc(err.message);}}else{failed=true;status.innerHTML="Не удалось загрузить "+esc(jobs[index].file)+" (HTTP "+x.status+").";}};x.onerror=function(){failed=true;status.innerHTML="Ошибка сети при загрузке "+esc(jobs[index].file);};x.send(null);}(i));
     function finish(meta){var j,k,item,legacyMap={};for(j=0;j<topics.length;j++)if(topics[j].legacy)for(k=0;k<topics[j].legacy.length;k++)legacyMap[topics[j].legacy[k]]=topics[j].id;
       terms=[];for(j=0;j<parts.length;j++){for(k=0;k<parts[j].length;k++){item=parts[j][k];if(meta[j].legacy)item.glossary=legacyMap[meta[j].legacy];terms.push(item);}}
-      status.hidden=true;document.body.className="home-mode";renderDisciplines();renderTopics();
+      status.hidden=true;document.body.className="home-mode";renderDisciplines();topicScreen.hidden=true;glossaryScreen.hidden=true;
     }
   }
   var request=new XMLHttpRequest();request.open("GET","data/glossaries.json",true);request.onreadystatechange=function(){if(request.readyState!==4)return;if(request.status>=200&&request.status<300){try{catalog=JSON.parse(request.responseText);load();}catch(e){status.innerHTML="Ошибка каталога: "+esc(e.message);}}else status.innerHTML="Не удалось загрузить каталог (HTTP "+request.status+").";};request.onerror=function(){status.innerHTML="Нет соединения с каталогом.";};request.send(null);
