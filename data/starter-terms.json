@@ -1,0 +1,567 @@
+[
+  {
+    "id": "general-condition",
+    "glossary": "prop-general",
+    "term_en": "General condition",
+    "term_ru": "общее состояние",
+    "pronunciation_ru": "",
+    "definition_ru": "Оценка общего самочувствия и тяжести состояния пациента.",
+    "tags": [
+      "examination",
+      "general"
+    ],
+    "related": []
+  },
+  {
+    "id": "chief-complaint",
+    "glossary": "prop-general",
+    "term_en": "Chief complaint",
+    "term_ru": "основная жалоба",
+    "pronunciation_ru": "",
+    "definition_ru": "Симптом или проблема, которая больше всего беспокоит пациента и стала причиной обращения.",
+    "tags": [
+      "history"
+    ],
+    "related": []
+  },
+  {
+    "id": "past-medical-history",
+    "glossary": "prop-general",
+    "term_en": "Past medical history",
+    "term_ru": "анамнез жизни и заболеваний",
+    "pronunciation_ru": "",
+    "definition_ru": "Сведения о перенесённых и хронических заболеваниях, операциях, аллергиях и лечении.",
+    "tags": [
+      "history"
+    ],
+    "related": []
+  },
+  {
+    "id": "inspection",
+    "glossary": "prop-general",
+    "term_en": "Inspection",
+    "term_ru": "осмотр",
+    "pronunciation_ru": "",
+    "definition_ru": "Метод физикального обследования, основанный на визуальной оценке пациента.",
+    "tags": [
+      "examination"
+    ],
+    "related": []
+  },
+  {
+    "id": "dyspnea",
+    "glossary": "prop-respiratory",
+    "term_en": "Dyspnea",
+    "term_ru": "одышка",
+    "pronunciation_ru": "",
+    "definition_ru": "Субъективное ощущение затруднённого дыхания или нехватки воздуха.",
+    "tags": [
+      "respiratory",
+      "symptom"
+    ],
+    "related": []
+  },
+  {
+    "id": "cough",
+    "glossary": "prop-respiratory",
+    "term_en": "Cough",
+    "term_ru": "кашель",
+    "pronunciation_ru": "",
+    "definition_ru": "Защитный рефлекс, направленный на очищение дыхательных путей.",
+    "tags": [
+      "respiratory",
+      "symptom"
+    ],
+    "related": []
+  },
+  {
+    "id": "wheezing",
+    "glossary": "prop-respiratory",
+    "term_en": "Wheezing",
+    "term_ru": "свистящие хрипы",
+    "pronunciation_ru": "",
+    "definition_ru": "Непрерывные музыкальные дыхательные шумы, чаще связанные с сужением дыхательных путей.",
+    "tags": [
+      "respiratory",
+      "auscultation"
+    ],
+    "related": []
+  },
+  {
+    "id": "percussion",
+    "glossary": "prop-respiratory",
+    "term_en": "Percussion",
+    "term_ru": "перкуссия",
+    "pronunciation_ru": "",
+    "definition_ru": "Метод исследования органов по характеру звука, возникающего при постукивании.",
+    "tags": [
+      "examination"
+    ],
+    "related": []
+  },
+  {
+    "id": "palpitation",
+    "glossary": "prop-cardiovascular",
+    "term_en": "Palpitation",
+    "term_ru": "сердцебиение",
+    "pronunciation_ru": "",
+    "definition_ru": "Субъективное ощущение усиленных, учащённых или нерегулярных сокращений сердца.",
+    "tags": [
+      "cardiology",
+      "symptom"
+    ],
+    "related": []
+  },
+  {
+    "id": "murmur",
+    "glossary": "prop-cardiovascular",
+    "term_en": "Heart murmur",
+    "term_ru": "сердечный шум",
+    "pronunciation_ru": "",
+    "definition_ru": "Дополнительный звук при аускультации сердца, возникающий из-за турбулентного кровотока.",
+    "tags": [
+      "cardiology",
+      "auscultation"
+    ],
+    "related": []
+  },
+  {
+    "id": "blood pressure",
+    "glossary": "prop-cardiovascular",
+    "term_en": "Blood pressure",
+    "term_ru": "артериальное давление",
+    "pronunciation_ru": "",
+    "definition_ru": "Давление крови на стенки артерий; обычно оценивается систолическое и диастолическое значения.",
+    "tags": [
+      "cardiology",
+      "vitals"
+    ],
+    "related": []
+  },
+  {
+    "id": "edema",
+    "glossary": "prop-cardiovascular",
+    "term_en": "Edema",
+    "term_ru": "отёк",
+    "pronunciation_ru": "",
+    "definition_ru": "Избыточное накопление жидкости в межклеточном пространстве тканей.",
+    "tags": [
+      "symptom"
+    ],
+    "related": []
+  },
+  {
+    "id": "nausea",
+    "glossary": "prop-digestive",
+    "term_en": "Nausea",
+    "term_ru": "тошнота",
+    "pronunciation_ru": "",
+    "definition_ru": "Неприятное ощущение в верхней части живота или горле, часто предшествующее рвоте.",
+    "tags": [
+      "gastroenterology",
+      "symptom"
+    ],
+    "related": []
+  },
+  {
+    "id": "heartburn",
+    "glossary": "prop-digestive",
+    "term_en": "Heartburn",
+    "term_ru": "изжога",
+    "pronunciation_ru": "",
+    "definition_ru": "Жжение за грудиной, часто связанное с забросом содержимого желудка в пищевод.",
+    "tags": [
+      "gastroenterology",
+      "symptom"
+    ],
+    "related": []
+  },
+  {
+    "id": "abdominal tenderness",
+    "glossary": "prop-digestive",
+    "term_en": "Abdominal tenderness",
+    "term_ru": "болезненность живота при пальпации",
+    "pronunciation_ru": "",
+    "definition_ru": "Болезненное ощущение, возникающее при надавливании на брюшную стенку.",
+    "tags": [
+      "examination"
+    ],
+    "related": []
+  },
+  {
+    "id": "bloating",
+    "glossary": "prop-digestive",
+    "term_en": "Bloating",
+    "term_ru": "вздутие живота",
+    "pronunciation_ru": "",
+    "definition_ru": "Ощущение распирания живота, часто связанное с повышенным газообразованием.",
+    "tags": [
+      "symptom"
+    ],
+    "related": []
+  },
+  {
+    "id": "dysuria",
+    "glossary": "prop-urinary",
+    "term_en": "Dysuria",
+    "term_ru": "болезненное мочеиспускание",
+    "pronunciation_ru": "",
+    "definition_ru": "Боль, жжение или дискомфорт во время мочеиспускания.",
+    "tags": [
+      "urology",
+      "symptom"
+    ],
+    "related": []
+  },
+  {
+    "id": "hematuria",
+    "glossary": "prop-urinary",
+    "term_en": "Hematuria",
+    "term_ru": "гематурия",
+    "pronunciation_ru": "",
+    "definition_ru": "Наличие эритроцитов или крови в моче.",
+    "tags": [
+      "urology",
+      "symptom"
+    ],
+    "related": []
+  },
+  {
+    "id": "urinary frequency",
+    "glossary": "prop-urinary",
+    "term_en": "Urinary frequency",
+    "term_ru": "учащённое мочеиспускание",
+    "pronunciation_ru": "",
+    "definition_ru": "Увеличение частоты мочеиспускания, не обязательно сопровождающееся увеличением общего объёма мочи.",
+    "tags": [
+      "urology"
+    ],
+    "related": []
+  },
+  {
+    "id": "urinary retention",
+    "glossary": "prop-urinary",
+    "term_en": "Urinary retention",
+    "term_ru": "задержка мочи",
+    "pronunciation_ru": "",
+    "definition_ru": "Невозможность полностью или частично опорожнить мочевой пузырь.",
+    "tags": [
+      "urology"
+    ],
+    "related": []
+  },
+  {
+    "id": "gestational age",
+    "glossary": "obgyn-obstetrics",
+    "term_en": "Gestational age",
+    "term_ru": "срок беременности",
+    "pronunciation_ru": "",
+    "definition_ru": "Продолжительность беременности, обычно рассчитываемая от первого дня последней менструации.",
+    "tags": [
+      "obstetrics",
+      "pregnancy"
+    ],
+    "related": []
+  },
+  {
+    "id": "fetal heart rate",
+    "glossary": "obgyn-obstetrics",
+    "term_en": "Fetal heart rate",
+    "term_ru": "частота сердечных сокращений плода",
+    "pronunciation_ru": "",
+    "definition_ru": "Количество сердечных сокращений плода за минуту.",
+    "tags": [
+      "obstetrics",
+      "fetus"
+    ],
+    "related": []
+  },
+  {
+    "id": "contractions",
+    "glossary": "obgyn-obstetrics",
+    "term_en": "Uterine contractions",
+    "term_ru": "схватки",
+    "pronunciation_ru": "",
+    "definition_ru": "Ритмические сокращения матки, способствующие раскрытию шейки матки и продвижению плода в родах.",
+    "tags": [
+      "obstetrics",
+      "labor"
+    ],
+    "related": []
+  },
+  {
+    "id": "cervical dilation",
+    "glossary": "obgyn-obstetrics",
+    "term_en": "Cervical dilation",
+    "term_ru": "раскрытие шейки матки",
+    "pronunciation_ru": "",
+    "definition_ru": "Увеличение диаметра наружного и внутреннего зева шейки матки в процессе родов.",
+    "tags": [
+      "obstetrics",
+      "labor"
+    ],
+    "related": []
+  },
+  {
+    "id": "due date",
+    "glossary": "obgyn-obstetrics",
+    "term_en": "Estimated due date",
+    "term_ru": "предполагаемая дата родов",
+    "pronunciation_ru": "",
+    "definition_ru": "Расчётная дата завершения беременности; фактические роды могут произойти раньше или позже.",
+    "tags": [
+      "obstetrics",
+      "pregnancy"
+    ],
+    "related": []
+  },
+  {
+    "id": "mood",
+    "glossary": "psy-mental",
+    "term_en": "Mood",
+    "term_ru": "настроение",
+    "pronunciation_ru": "",
+    "definition_ru": "Длительное эмоциональное состояние, которое пациент описывает субъективно.",
+    "tags": [
+      "mental-status",
+      "affect"
+    ],
+    "related": []
+  },
+  {
+    "id": "affect",
+    "glossary": "psy-mental",
+    "term_en": "Affect",
+    "term_ru": "аффект / эмоциональное выражение",
+    "pronunciation_ru": "",
+    "definition_ru": "Наблюдаемое внешнее проявление эмоционального состояния пациента.",
+    "tags": [
+      "mental-status"
+    ],
+    "related": []
+  },
+  {
+    "id": "orientation",
+    "glossary": "psy-mental",
+    "term_en": "Orientation",
+    "term_ru": "ориентировка",
+    "pronunciation_ru": "",
+    "definition_ru": "Осознание пациентом собственной личности, места, времени и текущей ситуации.",
+    "tags": [
+      "mental-status",
+      "cognition"
+    ],
+    "related": []
+  },
+  {
+    "id": "insight",
+    "glossary": "psy-mental",
+    "term_en": "Insight",
+    "term_ru": "критика к своему состоянию",
+    "pronunciation_ru": "",
+    "definition_ru": "Способность пациента осознавать наличие психического расстройства и понимать его влияние.",
+    "tags": [
+      "mental-status"
+    ],
+    "related": []
+  },
+  {
+    "id": "delusion",
+    "glossary": "psy-symptoms",
+    "term_en": "Delusion",
+    "term_ru": "бред",
+    "pronunciation_ru": "",
+    "definition_ru": "Стойкое ложное убеждение, не соответствующее действительности и сохраняющееся вопреки убедительным опровержениям.",
+    "tags": [
+      "psychopathology"
+    ],
+    "related": []
+  },
+  {
+    "id": "hallucination",
+    "glossary": "psy-symptoms",
+    "term_en": "Hallucination",
+    "term_ru": "галлюцинация",
+    "pronunciation_ru": "",
+    "definition_ru": "Восприятие без соответствующего внешнего стимула, переживаемое как реальное.",
+    "tags": [
+      "psychopathology",
+      "perception"
+    ],
+    "related": []
+  },
+  {
+    "id": "anhedonia",
+    "glossary": "psy-symptoms",
+    "term_en": "Anhedonia",
+    "term_ru": "ангедония",
+    "pronunciation_ru": "",
+    "definition_ru": "Снижение или утрата способности испытывать удовольствие.",
+    "tags": [
+      "psychopathology",
+      "mood"
+    ],
+    "related": []
+  },
+  {
+    "id": "flight of ideas",
+    "glossary": "psy-symptoms",
+    "term_en": "Flight of ideas",
+    "term_ru": "скачка идей",
+    "pronunciation_ru": "",
+    "definition_ru": "Ускоренное мышление с быстрым переходом от одной темы к другой по поверхностным ассоциациям.",
+    "tags": [
+      "thought"
+    ],
+    "related": []
+  },
+  {
+    "id": "major depressive disorder",
+    "glossary": "psy-disorders",
+    "term_en": "Major depressive disorder",
+    "term_ru": "большое депрессивное расстройство",
+    "pronunciation_ru": "",
+    "definition_ru": "Расстройство настроения с эпизодом стойкого сниженного настроения и/или утраты интереса, сопровождаемым другими симптомами.",
+    "tags": [
+      "diagnosis",
+      "mood"
+    ],
+    "related": []
+  },
+  {
+    "id": "bipolar disorder",
+    "glossary": "psy-disorders",
+    "term_en": "Bipolar disorder",
+    "term_ru": "биполярное аффективное расстройство",
+    "pronunciation_ru": "",
+    "definition_ru": "Расстройство настроения с эпизодами депрессии и мании или гипомании.",
+    "tags": [
+      "diagnosis",
+      "mood"
+    ],
+    "related": []
+  },
+  {
+    "id": "schizophrenia",
+    "glossary": "psy-disorders",
+    "term_en": "Schizophrenia",
+    "term_ru": "шизофрения",
+    "pronunciation_ru": "",
+    "definition_ru": "Психическое расстройство, характеризующееся нарушениями мышления, восприятия, эмоциональной сферы и поведения.",
+    "tags": [
+      "diagnosis",
+      "psychosis"
+    ],
+    "related": []
+  },
+  {
+    "id": "panic disorder",
+    "glossary": "psy-disorders",
+    "term_en": "Panic disorder",
+    "term_ru": "паническое расстройство",
+    "pronunciation_ru": "",
+    "definition_ru": "Расстройство с повторяющимися неожиданными паническими атаками и тревогой ожидания их повторения.",
+    "tags": [
+      "diagnosis",
+      "anxiety"
+    ],
+    "related": []
+  },
+  {
+    "id": "mental status examination",
+    "glossary": "psy-diagnostics",
+    "term_en": "Mental status examination",
+    "term_ru": "исследование психического статуса",
+    "pronunciation_ru": "",
+    "definition_ru": "Структурированная оценка внешнего вида, поведения, речи, настроения, мышления, восприятия, познания и критики.",
+    "tags": [
+      "assessment"
+    ],
+    "related": []
+  },
+  {
+    "id": "differential diagnosis",
+    "glossary": "psy-diagnostics",
+    "term_en": "Differential diagnosis",
+    "term_ru": "дифференциальная диагностика",
+    "pronunciation_ru": "",
+    "definition_ru": "Процесс различения заболеваний со сходными проявлениями для определения наиболее вероятного диагноза.",
+    "tags": [
+      "assessment"
+    ],
+    "related": []
+  },
+  {
+    "id": "suicide risk assessment",
+    "glossary": "psy-diagnostics",
+    "term_en": "Suicide risk assessment",
+    "term_ru": "оценка суицидального риска",
+    "pronunciation_ru": "",
+    "definition_ru": "Клиническая оценка факторов риска, защитных факторов, мыслей, намерений и планов самоповреждения.",
+    "tags": [
+      "assessment",
+      "safety"
+    ],
+    "related": []
+  },
+  {
+    "id": "screening",
+    "glossary": "psy-diagnostics",
+    "term_en": "Screening",
+    "term_ru": "скрининг",
+    "pronunciation_ru": "",
+    "definition_ru": "Первичная оценка для выявления возможных признаков расстройства у людей без установленного диагноза.",
+    "tags": [
+      "assessment"
+    ],
+    "related": []
+  },
+  {
+    "id": "psychotherapy",
+    "glossary": "psy-treatment",
+    "term_en": "Psychotherapy",
+    "term_ru": "психотерапия",
+    "pronunciation_ru": "",
+    "definition_ru": "Метод лечения психических расстройств и психологических трудностей с использованием психологических методов.",
+    "tags": [
+      "treatment"
+    ],
+    "related": []
+  },
+  {
+    "id": "antidepressant",
+    "glossary": "psy-treatment",
+    "term_en": "Antidepressant",
+    "term_ru": "антидепрессант",
+    "pronunciation_ru": "",
+    "definition_ru": "Лекарственный препарат, применяемый прежде всего для лечения депрессивных и некоторых тревожных расстройств.",
+    "tags": [
+      "pharmacology"
+    ],
+    "related": []
+  },
+  {
+    "id": "antipsychotic",
+    "glossary": "psy-treatment",
+    "term_en": "Antipsychotic",
+    "term_ru": "антипсихотик",
+    "pronunciation_ru": "",
+    "definition_ru": "Лекарственный препарат, применяемый для лечения психотических симптомов и ряда других состояний.",
+    "tags": [
+      "pharmacology"
+    ],
+    "related": []
+  },
+  {
+    "id": "mood stabilizer",
+    "glossary": "psy-treatment",
+    "term_en": "Mood stabilizer",
+    "term_ru": "нормотимик",
+    "pronunciation_ru": "",
+    "definition_ru": "Препарат, применяемый для стабилизации настроения, в том числе при биполярном расстройстве.",
+    "tags": [
+      "pharmacology"
+    ],
+    "related": []
+  }
+]
