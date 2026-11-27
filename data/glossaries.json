@@ -193,6 +193,14 @@
           "icon": "💊",
           "color": "#3568f2",
           "file": "terms/psy-treatment.json"
+        },
+        {
+          "id": "psy-developmental",
+          "name": "Интеллектуальное и нейроразвитие",
+          "short": "РАЗВИТИЕ",
+          "icon": "🧩",
+          "color": "#a65bc5",
+          "file": "terms/psy-developmental.json"
         }
       ]
     }
