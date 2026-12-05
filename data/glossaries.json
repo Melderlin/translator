@@ -1,250 +1,931 @@
-{
-  "version": 2,
-  "disciplines": [
-    {
-      "id": "propedeutics",
-      "name": "Пропедевтика",
-      "subtitle": "INTERNAL MEDICINE",
-      "icon": "🩺",
-      "color": "#3568f2",
-      "topics": [
-        {
-          "id": "prop-general",
-          "name": "Общий осмотр",
-          "short": "ОСМОТР",
-          "icon": "👁️",
-          "color": "#e95145",
-          "file": "terms/prop-general.json"
-        },
-        {
-          "id": "prop-respiratory",
-          "name": "Дыхательная система",
-          "short": "ДЫХАНИЕ",
-          "icon": "🫁",
-          "color": "#3568f2",
-          "file": "terms/prop-respiratory.json"
-        },
-        {
-          "id": "prop-cardiovascular",
-          "name": "Сердечно-сосудистая система",
-          "short": "СЕРДЦЕ",
-          "icon": "❤️",
-          "color": "#63bd6b",
-          "file": "terms/prop-cardiovascular.json"
-        },
-        {
-          "id": "prop-digestive",
-          "name": "Пищеварительная система",
-          "short": "ЖКТ",
-          "icon": "🍽️",
-          "color": "#f4ca45",
-          "file": "terms/prop-digestive.json"
-        },
-        {
-          "id": "prop-urinary",
-          "name": "Мочевыделительная система",
-          "short": "ПОЧКИ",
-          "icon": "🧪",
-          "color": "#e95145",
-          "file": "terms/prop-urinary.json"
-        }
-      ]
-    },
-    {
-      "id": "obgyn",
-      "name": "Акушерство и гинекология",
-      "subtitle": "OBSTETRICS & GYNECOLOGY",
-      "icon": "🤰",
-      "color": "#e95145",
-      "topics": [
-        {
-          "id": "obgyn-pelvis",
-          "name": "Таз и тазовое дно",
-          "short": "ТАЗ",
-          "icon": "🦴",
-          "color": "#3568f2",
-          "legacy": [
-            "pelvis"
+[
+  {
+    "short": "Анатомия",
+    "title": "Анатомия женских половых органов",
+    "blocks": [
+      {
+        "title": "Вульва и промежность",
+        "terms": [
+          [
+            "Вульва",
+            "Vulva"
+          ],
+          [
+            "Лобок",
+            "Mons pubis"
+          ],
+          [
+            "Большие половые губы",
+            "Labia majora"
+          ],
+          [
+            "Малые половые губы",
+            "Labia minora"
+          ],
+          [
+            "Клитор",
+            "Clitoris"
+          ],
+          [
+            "Преддверие влагалища",
+            "Vaginal vestibule"
+          ],
+          [
+            "Большая железа преддверия (бартолинова железа)",
+            "Greater vestibular gland (Bartholin gland)"
+          ],
+          [
+            "Наружное отверстие уретры",
+            "External urethral meatus"
+          ],
+          [
+            "Отверстие влагалища",
+            "Vaginal orifice (introitus)"
+          ],
+          [
+            "Сухожильный центр промежности",
+            "Perineal body"
           ]
-        },
-        {
-          "id": "obgyn-vulva",
-          "name": "Вульва",
-          "short": "ВУЛЬВА",
-          "icon": "🌸",
-          "color": "#e95145",
-          "legacy": [
-            "vulva"
+        ]
+      },
+      {
+        "title": "Влагалище и шейка матки",
+        "terms": [
+          [
+            "Влагалище",
+            "Vagina"
+          ],
+          [
+            "Свод влагалища",
+            "Vaginal fornix"
+          ],
+          [
+            "Задний свод влагалища",
+            "Posterior vaginal fornix"
+          ],
+          [
+            "Шейка матки",
+            "Cervix (uterine cervix)"
+          ],
+          [
+            "Влагалищная часть шейки матки",
+            "Vaginal part of the cervix"
+          ],
+          [
+            "Эктоцервикс",
+            "Ectocervix"
+          ],
+          [
+            "Эндоцервикс",
+            "Endocervix"
+          ],
+          [
+            "Цервикальный канал",
+            "Cervical canal"
+          ],
+          [
+            "Наружный зев",
+            "External cervical os"
+          ],
+          [
+            "Внутренний зев",
+            "Internal cervical os"
+          ],
+          [
+            "Зона трансформации",
+            "Transformation zone"
           ]
-        },
-        {
-          "id": "obgyn-vagina",
-          "name": "Влагалище",
-          "short": "ВЛАГАЛИЩЕ",
-          "icon": "🌺",
-          "color": "#63bd6b",
-          "legacy": [
-            "vagina"
+        ]
+      },
+      {
+        "title": "Матка и её стенка",
+        "terms": [
+          [
+            "Матка",
+            "Uterus"
+          ],
+          [
+            "Дно матки",
+            "Fundus of the uterus"
+          ],
+          [
+            "Тело матки",
+            "Uterine corpus (body of the uterus)"
+          ],
+          [
+            "Перешеек матки",
+            "Uterine isthmus"
+          ],
+          [
+            "Полость матки",
+            "Uterine cavity"
+          ],
+          [
+            "Маточный угол",
+            "Uterine cornu"
+          ],
+          [
+            "Эндометрий",
+            "Endometrium"
+          ],
+          [
+            "Миометрий",
+            "Myometrium"
+          ],
+          [
+            "Периметрий",
+            "Perimetrium"
+          ],
+          [
+            "Параметрий",
+            "Parametrium"
           ]
-        },
-        {
-          "id": "obgyn-uterus",
-          "name": "Матка и эндометрий",
-          "short": "МАТКА",
-          "icon": "🩷",
-          "color": "#3568f2",
-          "legacy": [
-            "uterus"
+        ]
+      },
+      {
+        "title": "Трубы и яичники",
+        "terms": [
+          [
+            "Придатки матки",
+            "Uterine adnexa"
+          ],
+          [
+            "Яичник",
+            "Ovary"
+          ],
+          [
+            "Ворота яичника",
+            "Ovarian hilum"
+          ],
+          [
+            "Маточная труба",
+            "Uterine tube (fallopian tube)"
+          ],
+          [
+            "Воронка маточной трубы",
+            "Infundibulum of the uterine tube"
+          ],
+          [
+            "Бахромки маточной трубы",
+            "Fimbriae"
+          ],
+          [
+            "Ампула маточной трубы",
+            "Ampulla of the uterine tube"
+          ],
+          [
+            "Перешеек маточной трубы",
+            "Isthmus of the uterine tube"
+          ],
+          [
+            "Маточная часть трубы",
+            "Intramural part of the uterine tube"
+          ],
+          [
+            "Брюшное отверстие маточной трубы",
+            "Abdominal ostium of the uterine tube"
           ]
-        },
-        {
-          "id": "obgyn-cervix",
-          "name": "Шейка матки",
-          "short": "ШЕЙКА",
-          "icon": "🔴",
-          "color": "#f0a52e",
-          "legacy": [
-            "cervix"
+        ]
+      },
+      {
+        "title": "Связки, сосуды и топография",
+        "terms": [
+          [
+            "Широкая связка матки",
+            "Broad ligament of the uterus"
+          ],
+          [
+            "Круглая связка матки",
+            "Round ligament of the uterus"
+          ],
+          [
+            "Собственная связка яичника",
+            "Ovarian ligament"
+          ],
+          [
+            "Связка, подвешивающая яичник",
+            "Suspensory ligament of the ovary (infundibulopelvic ligament)"
+          ],
+          [
+            "Крестцово-маточные связки",
+            "Uterosacral ligaments"
+          ],
+          [
+            "Кардинальная связка",
+            "Cardinal ligament"
+          ],
+          [
+            "Брыжейка маточной трубы",
+            "Mesosalpinx"
+          ],
+          [
+            "Брыжейка яичника",
+            "Mesovarium"
+          ],
+          [
+            "Маточная артерия",
+            "Uterine artery"
+          ],
+          [
+            "Яичниковая артерия",
+            "Ovarian artery"
+          ],
+          [
+            "Прямокишечно-маточное углубление",
+            "Rectouterine pouch (pouch of Douglas)"
+          ],
+          [
+            "Пузырно-маточное углубление",
+            "Vesicouterine pouch"
           ]
-        },
-        {
-          "id": "obgyn-tubes",
-          "name": "Маточные трубы",
-          "short": "ТРУБЫ",
-          "icon": "〰️",
-          "color": "#63bd6b",
-          "legacy": [
-            "tubes"
+        ]
+      }
+    ]
+  },
+  {
+    "short": "Гистология",
+    "title": "Гистология яичников и маточных труб",
+    "blocks": [
+      {
+        "title": "Ткань яичника",
+        "terms": [
+          [
+            "Поверхностный эпителий яичника",
+            "Ovarian surface epithelium"
+          ],
+          [
+            "Белочная оболочка яичника",
+            "Tunica albuginea of the ovary"
+          ],
+          [
+            "Корковое вещество яичника",
+            "Ovarian cortex"
+          ],
+          [
+            "Мозговое вещество яичника",
+            "Ovarian medulla"
+          ],
+          [
+            "Строма яичника",
+            "Ovarian stroma"
+          ],
+          [
+            "Интерстициальные клетки",
+            "Interstitial cells"
           ]
-        },
-        {
-          "id": "obgyn-ovaries",
-          "name": "Яичники",
-          "short": "ЯИЧНИКИ",
-          "icon": "🥚",
-          "color": "#a65bc5",
-          "legacy": [
-            "ovaries"
+        ]
+      },
+      {
+        "title": "Созревание фолликула",
+        "terms": [
+          [
+            "Фолликулогенез",
+            "Folliculogenesis"
+          ],
+          [
+            "Примордиальный фолликул",
+            "Primordial follicle"
+          ],
+          [
+            "Первичный фолликул",
+            "Primary follicle"
+          ],
+          [
+            "Преантральный фолликул",
+            "Preantral follicle"
+          ],
+          [
+            "Антральный фолликул",
+            "Antral follicle"
+          ],
+          [
+            "Доминантный фолликул",
+            "Dominant follicle"
+          ],
+          [
+            "Зрелый фолликул (граафов пузырёк)",
+            "Mature follicle (Graafian follicle)"
+          ],
+          [
+            "Ооцит первого порядка",
+            "Primary oocyte"
+          ],
+          [
+            "Ооцит второго порядка",
+            "Secondary oocyte"
+          ],
+          [
+            "Атрезия фолликула",
+            "Follicular atresia"
           ]
-        },
-        {
-          "id": "obgyn-cycle",
-          "name": "Цикл и гормоны",
-          "short": "ЦИКЛ",
-          "icon": "🗓️",
-          "color": "#f4ca45",
-          "legacy": [
-            "cycle"
+        ]
+      },
+      {
+        "title": "Строение фолликула",
+        "terms": [
+          [
+            "Фолликулярная полость",
+            "Follicular antrum"
+          ],
+          [
+            "Фолликулярная жидкость",
+            "Follicular fluid"
+          ],
+          [
+            "Гранулёзные клетки",
+            "Granulosa cells"
+          ],
+          [
+            "Базальная мембрана",
+            "Basement membrane"
+          ],
+          [
+            "Внутренняя тека",
+            "Theca interna"
+          ],
+          [
+            "Наружная тека",
+            "Theca externa"
+          ],
+          [
+            "Прозрачная оболочка ооцита",
+            "Zona pellucida"
+          ],
+          [
+            "Лучистый венец",
+            "Corona radiata"
+          ],
+          [
+            "Яйценосный бугорок",
+            "Cumulus oophorus"
           ]
-        },
-        {
-          "id": "obgyn-obstetrics",
-          "name": "Беременность и роды",
-          "short": "АКУШЕРСТВО",
-          "icon": "🤱",
-          "color": "#e95145",
-          "file": "terms/obgyn-obstetrics.json"
-        }
-      ]
-    },
-    {
-      "id": "psychiatry",
-      "name": "Психиатрия",
-      "subtitle": "PSYCHIATRY",
-      "icon": "🧠",
-      "color": "#63bd6b",
-      "topics": [
-        {
-          "id": "psy-mental",
-          "name": "Психический статус",
-          "short": "СТАТУС",
-          "icon": "🧠",
-          "color": "#3568f2",
-          "file": "terms/psy-mental.json"
-        },
-        {
-          "id": "psy-symptoms",
-          "name": "Симптомы и синдромы",
-          "short": "СИМПТОМЫ",
-          "icon": "💭",
-          "color": "#e95145",
-          "file": "terms/psy-symptoms.json"
-        },
-        {
-          "id": "psy-disorders",
-          "name": "Психические расстройства",
-          "short": "РАССТРОЙСТВА",
-          "icon": "🧩",
-          "color": "#63bd6b",
-          "file": "terms/psy-disorders.json"
-        },
-        {
-          "id": "psy-diagnostics",
-          "name": "Диагностика",
-          "short": "ДИАГНОСТИКА",
-          "icon": "📋",
-          "color": "#f4ca45",
-          "file": "terms/psy-diagnostics.json"
-        },
-        {
-          "id": "psy-treatment",
-          "name": "Лечение и препараты",
-          "short": "ЛЕЧЕНИЕ",
-          "icon": "💊",
-          "color": "#3568f2",
-          "file": "terms/psy-treatment.json"
-        },
-        {
-          "id": "psy-developmental",
-          "name": "Интеллектуальное и нейроразвитие",
-          "short": "РАЗВИТИЕ",
-          "icon": "🧩",
-          "color": "#a65bc5",
-          "file": "terms/psy-developmental.json"
-        }
-      ]
-    }
-  ],
-  "legacy_files": [
-    {
-      "file": "terms/pelvis-a.json",
-      "legacy": "pelvis"
-    },
-    {
-      "file": "terms/pelvis-b.json",
-      "legacy": "pelvis"
-    },
-    {
-      "file": "terms/vulva.json",
-      "legacy": "vulva"
-    },
-    {
-      "file": "terms/vagina.json",
-      "legacy": "vagina"
-    },
-    {
-      "file": "terms/uterus-a.json",
-      "legacy": "uterus"
-    },
-    {
-      "file": "terms/uterus-b.json",
-      "legacy": "uterus"
-    },
-    {
-      "file": "terms/cervix.json",
-      "legacy": "cervix"
-    },
-    {
-      "file": "terms/tubes.json",
-      "legacy": "tubes"
-    },
-    {
-      "file": "terms/ovaries.json",
-      "legacy": "ovaries"
-    },
-    {
-      "file": "terms/cycle.json",
-      "legacy": "cycle"
-    }
-  ]
-}
+        ]
+      },
+      {
+        "title": "Овуляция и жёлтое тело",
+        "terms": [
+          [
+            "Овуляция",
+            "Ovulation"
+          ],
+          [
+            "Лютеинизация",
+            "Luteinization"
+          ],
+          [
+            "Геморрагическое тело",
+            "Corpus hemorrhagicum"
+          ],
+          [
+            "Жёлтое тело",
+            "Corpus luteum"
+          ],
+          [
+            "Гранулёзолютеиновые клетки",
+            "Granulosa lutein cells"
+          ],
+          [
+            "Текалютеиновые клетки",
+            "Theca lutein cells"
+          ],
+          [
+            "Лютеолиз",
+            "Luteolysis"
+          ],
+          [
+            "Белое тело",
+            "Corpus albicans"
+          ]
+        ]
+      },
+      {
+        "title": "Стенка маточной трубы",
+        "terms": [
+          [
+            "Складки слизистой оболочки",
+            "Mucosal folds"
+          ],
+          [
+            "Однослойный цилиндрический эпителий",
+            "Simple columnar epithelium"
+          ],
+          [
+            "Реснитчатая клетка",
+            "Ciliated cell"
+          ],
+          [
+            "Секреторная клетка эпителия трубы",
+            "Tubal secretory cell"
+          ],
+          [
+            "Реснички",
+            "Cilia"
+          ],
+          [
+            "Собственная пластинка слизистой оболочки",
+            "Lamina propria"
+          ],
+          [
+            "Мышечная оболочка",
+            "Muscularis"
+          ],
+          [
+            "Внутренний циркулярный слой",
+            "Inner circular muscle layer"
+          ],
+          [
+            "Наружный продольный слой",
+            "Outer longitudinal muscle layer"
+          ],
+          [
+            "Серозная оболочка",
+            "Serosa"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "short": "Трофобластическая болезнь",
+    "title": "Гестационная трофобластическая болезнь",
+    "blocks": [
+      {
+        "title": "Трофобласт и ворсины хориона",
+        "terms": [
+          [
+            "Гестационная трофобластическая болезнь",
+            "Gestational trophoblastic disease (GTD)"
+          ],
+          [
+            "Трофобласт",
+            "Trophoblast"
+          ],
+          [
+            "Цитотрофобласт",
+            "Cytotrophoblast"
+          ],
+          [
+            "Синцитиотрофобласт",
+            "Syncytiotrophoblast"
+          ],
+          [
+            "Промежуточный трофобласт",
+            "Intermediate trophoblast"
+          ],
+          [
+            "Ворсины хориона",
+            "Chorionic villi"
+          ],
+          [
+            "Гидропическая дегенерация ворсин",
+            "Hydropic degeneration of chorionic villi"
+          ],
+          [
+            "Пролиферация трофобласта",
+            "Trophoblastic proliferation"
+          ]
+        ]
+      },
+      {
+        "title": "Пузырный занос",
+        "terms": [
+          [
+            "Пузырный занос",
+            "Hydatidiform mole (molar pregnancy)"
+          ],
+          [
+            "Полный пузырный занос",
+            "Complete hydatidiform mole (CHM)"
+          ],
+          [
+            "Частичный пузырный занос",
+            "Partial hydatidiform mole (PHM)"
+          ],
+          [
+            "Андрогенетическая диплоидия",
+            "Androgenetic diploidy"
+          ],
+          [
+            "Диандрическая триплоидия",
+            "Diandric triploidy"
+          ],
+          [
+            "Иммуногистохимическое окрашивание на p57",
+            "p57 immunostaining"
+          ],
+          [
+            "Отёчные ворсины",
+            "Hydropic villi"
+          ]
+        ]
+      },
+      {
+        "title": "Трофобластическая неоплазия",
+        "terms": [
+          [
+            "Гестационная трофобластическая неоплазия",
+            "Gestational trophoblastic neoplasia (GTN)"
+          ],
+          [
+            "Трофобластическая неоплазия после пузырного заноса",
+            "Postmolar gestational trophoblastic neoplasia"
+          ],
+          [
+            "Инвазивный пузырный занос",
+            "Invasive mole"
+          ],
+          [
+            "Гестационная хориокарцинома",
+            "Gestational choriocarcinoma"
+          ],
+          [
+            "Трофобластическая опухоль плацентарной площадки",
+            "Placental site trophoblastic tumor (PSTT)"
+          ],
+          [
+            "Эпителиоидная трофобластическая опухоль",
+            "Epithelioid trophoblastic tumor (ETT)"
+          ],
+          [
+            "Инвазия в миометрий",
+            "Myometrial invasion"
+          ],
+          [
+            "Метастазы в лёгких",
+            "Pulmonary metastases"
+          ]
+        ]
+      },
+      {
+        "title": "Клиника и диагностика",
+        "terms": [
+          [
+            "Кровянистые выделения из влагалища",
+            "Vaginal bleeding"
+          ],
+          [
+            "Чрезмерная рвота беременных",
+            "Hyperemesis gravidarum"
+          ],
+          [
+            "Тека-лютеиновые кисты",
+            "Theca lutein cysts"
+          ],
+          [
+            "Хорионический гонадотропин человека",
+            "Human chorionic gonadotropin (hCG)"
+          ],
+          [
+            "Бета-субъединица ХГЧ",
+            "Beta subunit of hCG (β-hCG)"
+          ],
+          [
+            "Ультразвуковая картина «снежной бури»",
+            "Snowstorm appearance on ultrasound"
+          ],
+          [
+            "Гистологическое исследование",
+            "Histopathological examination"
+          ]
+        ]
+      },
+      {
+        "title": "Лечение и наблюдение",
+        "terms": [
+          [
+            "Вакуум-аспирация содержимого матки",
+            "Suction evacuation of the uterus"
+          ],
+          [
+            "Динамическое определение ХГЧ",
+            "Serial hCG measurements"
+          ],
+          [
+            "Плато уровня ХГЧ",
+            "hCG plateau"
+          ],
+          [
+            "Нарастание уровня ХГЧ",
+            "Rising hCG levels"
+          ],
+          [
+            "Нормализация уровня ХГЧ",
+            "hCG normalization"
+          ],
+          [
+            "Анатомическая стадия по FIGO",
+            "FIGO anatomical stage"
+          ],
+          [
+            "Модифицированная прогностическая шкала ВОЗ",
+            "Modified WHO prognostic scoring system"
+          ],
+          [
+            "Неоплазия низкого риска",
+            "Low-risk GTN"
+          ],
+          [
+            "Неоплазия высокого риска",
+            "High-risk GTN"
+          ],
+          [
+            "Монохимиотерапия",
+            "Single-agent chemotherapy"
+          ],
+          [
+            "Полихимиотерапия",
+            "Multiagent chemotherapy"
+          ],
+          [
+            "Метотрексат",
+            "Methotrexate"
+          ],
+          [
+            "Дактиномицин (актиномицин D)",
+            "Dactinomycin (actinomycin D)"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "short": "Опухоли яичников",
+    "title": "Доброкачественные и злокачественные опухоли яичников",
+    "blocks": [
+      {
+        "title": "Образования и УЗ-признаки",
+        "terms": [
+          [
+            "Объёмное образование придатков",
+            "Adnexal mass"
+          ],
+          [
+            "Опухоль яичника",
+            "Ovarian tumor"
+          ],
+          [
+            "Доброкачественная опухоль",
+            "Benign tumor"
+          ],
+          [
+            "Злокачественная опухоль",
+            "Malignant tumor"
+          ],
+          [
+            "Функциональная киста яичника",
+            "Functional ovarian cyst"
+          ],
+          [
+            "Эндометриома яичника",
+            "Ovarian endometrioma"
+          ],
+          [
+            "Однокамерное кистозное образование",
+            "Unilocular cystic lesion"
+          ],
+          [
+            "Многокамерное образование",
+            "Multilocular lesion"
+          ],
+          [
+            "Солидный компонент",
+            "Solid component"
+          ],
+          [
+            "Сосочковые разрастания",
+            "Papillary projections"
+          ],
+          [
+            "Перегородка кисты",
+            "Cyst septation"
+          ],
+          [
+            "Асцит",
+            "Ascites"
+          ]
+        ]
+      },
+      {
+        "title": "Доброкачественные опухоли",
+        "terms": [
+          [
+            "Серозная цистаденома",
+            "Serous cystadenoma"
+          ],
+          [
+            "Муцинозная цистаденома",
+            "Mucinous cystadenoma"
+          ],
+          [
+            "Цистаденофиброма",
+            "Cystadenofibroma"
+          ],
+          [
+            "Зрелая кистозная тератома (дермоидная киста)",
+            "Mature cystic teratoma (dermoid cyst)"
+          ],
+          [
+            "Фиброма яичника",
+            "Ovarian fibroma"
+          ],
+          [
+            "Текома",
+            "Thecoma"
+          ],
+          [
+            "Доброкачественная опухоль Бреннера",
+            "Benign Brenner tumor"
+          ],
+          [
+            "Синдром Мейгса",
+            "Meigs syndrome"
+          ],
+          [
+            "Перекрут придатков",
+            "Adnexal torsion"
+          ]
+        ]
+      },
+      {
+        "title": "Пограничные и эпителиальные опухоли",
+        "terms": [
+          [
+            "Пограничная опухоль яичника",
+            "Borderline ovarian tumor (BOT)"
+          ],
+          [
+            "Серозная пограничная опухоль",
+            "Serous borderline tumor"
+          ],
+          [
+            "Муцинозная пограничная опухоль",
+            "Mucinous borderline tumor"
+          ],
+          [
+            "Стромальная инвазия",
+            "Stromal invasion"
+          ],
+          [
+            "Эпителиальный рак яичника",
+            "Epithelial ovarian cancer"
+          ],
+          [
+            "Серозная карцинома высокой степени злокачественности",
+            "High-grade serous carcinoma (HGSC)"
+          ],
+          [
+            "Серозная карцинома низкой степени злокачественности",
+            "Low-grade serous carcinoma (LGSC)"
+          ],
+          [
+            "Эндометриоидная карцинома",
+            "Endometrioid carcinoma"
+          ],
+          [
+            "Светлоклеточная карцинома",
+            "Clear cell carcinoma"
+          ],
+          [
+            "Муцинозная карцинома",
+            "Mucinous carcinoma"
+          ],
+          [
+            "Серозная трубная интраэпителиальная карцинома",
+            "Serous tubal intraepithelial carcinoma (STIC)"
+          ]
+        ]
+      },
+      {
+        "title": "Герминогенные и стромальные опухоли",
+        "terms": [
+          [
+            "Герминогенная опухоль",
+            "Germ cell tumor"
+          ],
+          [
+            "Дисгерминома",
+            "Dysgerminoma"
+          ],
+          [
+            "Опухоль желточного мешка",
+            "Yolk sac tumor"
+          ],
+          [
+            "Незрелая тератома",
+            "Immature teratoma"
+          ],
+          [
+            "Эмбриональная карцинома",
+            "Embryonal carcinoma"
+          ],
+          [
+            "Опухоль стромы полового тяжа",
+            "Sex cord-stromal tumor"
+          ],
+          [
+            "Гранулёзоклеточная опухоль взрослого типа",
+            "Adult-type granulosa cell tumor"
+          ],
+          [
+            "Ювенильная гранулёзоклеточная опухоль",
+            "Juvenile granulosa cell tumor"
+          ],
+          [
+            "Опухоль из клеток Сертоли и Лейдига",
+            "Sertoli-Leydig cell tumor"
+          ]
+        ]
+      },
+      {
+        "title": "Маркеры и распространение",
+        "terms": [
+          [
+            "Опухолевый маркер",
+            "Tumor marker"
+          ],
+          [
+            "Раковый антиген 125",
+            "Cancer antigen 125 (CA-125)"
+          ],
+          [
+            "Альфа-фетопротеин",
+            "Alpha-fetoprotein (AFP)"
+          ],
+          [
+            "Лактатдегидрогеназа",
+            "Lactate dehydrogenase (LDH)"
+          ],
+          [
+            "Ингибин B",
+            "Inhibin B"
+          ],
+          [
+            "Канцероматоз брюшины",
+            "Peritoneal carcinomatosis"
+          ],
+          [
+            "Метастаз в большой сальник",
+            "Omental metastasis"
+          ],
+          [
+            "Опухоль Крукенберга",
+            "Krukenberg tumor"
+          ],
+          [
+            "Поражение тазовых лимфатических узлов",
+            "Pelvic lymph node involvement"
+          ]
+        ]
+      },
+      {
+        "title": "Операции и лечение",
+        "terms": [
+          [
+            "Хирургическое стадирование",
+            "Surgical staging"
+          ],
+          [
+            "Цитологическое исследование перитонеальных смывов",
+            "Peritoneal washing cytology"
+          ],
+          [
+            "Цистэктомия яичника (удаление кисты)",
+            "Ovarian cystectomy"
+          ],
+          [
+            "Односторонняя сальпингоофорэктомия",
+            "Unilateral salpingo-oophorectomy"
+          ],
+          [
+            "Двусторонняя сальпингоофорэктомия",
+            "Bilateral salpingo-oophorectomy"
+          ],
+          [
+            "Оментэктомия",
+            "Omentectomy"
+          ],
+          [
+            "Циторедуктивная операция",
+            "Cytoreductive surgery (debulking surgery)"
+          ],
+          [
+            "Макроскопическая остаточная опухоль",
+            "Macroscopic residual disease"
+          ],
+          [
+            "Операция с сохранением фертильности",
+            "Fertility-sparing surgery"
+          ],
+          [
+            "Неоадъювантная химиотерапия",
+            "Neoadjuvant chemotherapy"
+          ],
+          [
+            "Адъювантная химиотерапия",
+            "Adjuvant chemotherapy"
+          ]
+        ]
+      }
+    ]
+  }
+]
